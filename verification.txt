@@ -1,3 +1,4 @@
+Two transverse variables: 256 radial identities, 27 lifted Hamilton brackets, 390 strict frame tests and three shear tests per frame
 Accelerated reference: 2970 velocity pairs, level derivative, signed virial and 1212 saturation checks
 Tangent parabola normal form 2 2 3 sign -1 665 terms to weight 18
 Tangent parabola normal form 2 2 3 sign 1 665 terms to weight 18

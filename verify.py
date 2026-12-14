@@ -1121,7 +1121,82 @@ def acceleration_checks():
     print("Accelerated reference:",count,"velocity pairs, level derivative, signed virial and",n,"saturation checks")
 
 
+def transverse_checks():
+    t,s,z,u,v=[var(i,5) for i in range(5)]
+    one={(0,0,0,0,0):Q(1)}
+    def minus(A,B):return plus(A,scale(-1,B))
+    def rad(A):return plus(prod(t,diff(0,A)),prod(s,diff(1,A)))
+    def mean(A):return {m:c/(2+m[0]+m[1]) for m,c in A.items()}
+    def curl(A,B):
+        return plus(diff(0,B),scale(-1,diff(1,A)),prod(A,diff(2,B)),scale(-1,prod(B,diff(2,A))))
+    cnt=0
+    for j,k,l in product(range(8),range(8),range(4)):
+        f={(j,k,l,0,0):Q((j-2*k+3*l+1) or 1)}
+        assert mean(plus(scale(2,f),rad(f)))==f
+        A,B=scale(-1,prod(s,mean(f))),prod(t,mean(f))
+        assert curl(A,B)==f and not plus(prod(t,A),prod(s,B))
+        for r,co in [(A,scale(-1,s)),(B,t)]:
+            assert plus(r,rad(r))==prod(co,f)
+        assert rad(integ(1,f))==integ(1,plus(f,rad(f)))
+        cnt+=1
+    # Compare direct canonical Hamilton differentiation at zeta=1 to
+    # differentiation with the two lifted, noncommuting momenta.
+    nn=0
+    for c in (-2,1,3):
+        A=plus(t,prod(s,z),scale(c,prod(t,t)))
+        B=plus(prod(t,z,z),prod(t,s),scale(c,s))
+        m=(plus(u,A),plus(v,B))
+        Az,Bz=diff(2,A),diff(2,B)
+        F=curl(A,B)
+        C=plus(one,prod(t,z),prod(s,s))
+        for j,k in product(range(3),repeat=2):
+            q=prod(C,*([m[0]]*j+[m[1]]*k))
+            qu,qv=diff(3,q),diff(4,q)
+            qt,qs,qz=[minus(diff(i,q),plus(prod(qu,diff(i,A)),prod(qv,diff(i,B)))) for i in range(3)]
+            h0=minus(q,plus(prod(m[0],qu),prod(m[1],qv)))
+            hz=plus(qz,prod(Az,qu),prod(Bz,qv))
+            l=plus(one,scale(2,t),scale(c,s))
+            d=plus(t,scale(-3,s),scale(c,one))
+            G=plus(prod(l,m[0]),prod(d,m[1]))
+            direct=plus(prod(qu,diff(0,G)),prod(qv,diff(1,G)),
+                prod(minus(q,plus(prod(u,qu),prod(v,qv))),diff(2,G)),
+                prod(minus(prod(u,diff(2,q)),diff(0,q)),l),
+                prod(minus(prod(v,diff(2,q)),diff(1,q)),d))
+            lifted=plus(prod(m[0],plus(scale(2,qu),scale(c,qv))),prod(m[1],minus(qu,scale(3,qv))),
+                scale(-1,prod(l,plus(qt,prod(A,qz)))),scale(-1,prod(d,plus(qs,prod(B,qz)))),
+                prod(F,minus(prod(d,qu),prod(l,qv))),prod(plus(prod(l,Az),prod(d,Bz)),h0),prod(G,hz))
+            assert direct==lifted
+            nn+=1
+    def kinetic(j,k,L,a=0):
+        kin=prod(plus(u,scale(j,v)),plus(u,scale(k,v)))
+        return plus(scale(a,kin),
+            prod(plus(scale(L[0],u),scale(L[2],v)),diff(3,kin)),
+            prod(plus(scale(L[1],u),scale(L[3],v)),diff(4,kin)))
+    def coeff(P,u,v):
+        return P.get((0,0,0,2,0),0)*u*u+P.get((0,0,0,1,1),0)*u*v+P.get((0,0,0,0,2),0)*v*v
+    ns=0
+    for den in range(2,132):
+        e=Q(1,den)
+        slopes=(-1-e,Q(-1),Q(1))
+        for i,(sig,delta,mu) in enumerate([(1,-e,1),(-1,-2*e,1+e),(1,0,1+e)]):
+            j,k=[v for m,v in enumerate(slopes) if m!=i]
+            L=(-delta/2,-sig,-sig*mu,delta/2)
+            Y=kinetic(j,k,L)
+            a,b=coeff(Y,-j,1),coeff(Y,-k,1)
+            assert a==(k-j)*(e if i==0 else e+e*e) and b==(k-j)*e
+            assert coeff(Y,-j-k,2)==a+b and min(a,b)>0
+            R=(j+k)/2
+            for h in (-37,41):
+                y=kinetic(j,k,(-h,0,R,-1-h),2*h+1)
+                assert y==plus(prod(plus(u,scale(R,v)),plus(u,scale(R,v))),scale(((j-k)/2)**2,prod(v,v)))
+            z0=kinetic(j,k,(1,0,2*R,-1))
+            assert z0==scale(2,y)
+            ns+=1
+    print("Two transverse variables:",cnt,"radial identities,",nn,"lifted Hamilton brackets,",ns,"strict frame tests and three shear tests per frame")
+
+
 if __name__ == "__main__":
+    transverse_checks()
     acceleration_checks()
     for ww,zz,rap in [(2,2,3),(6,4,9),(10,6,15)]:
         for sig in (-1,1):

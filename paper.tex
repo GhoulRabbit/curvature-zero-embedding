@@ -43,10 +43,11 @@
 {\fontsize{19bp}{23bp}\selectfont\bfseries Smooth isometric embedding in six dimensions\\at curvature zeros of three-manifolds\par}
 \vspace{5pt}{\large Zirun Nie\par}
 Qiuzhen College, Tsinghua University\par
-14 December 2026 \quad Version 1.0
+14 December 2026 \quad Version 2.0
 \end{center}
 \noindent\textbf{Abstract.}
-We prove smooth local isometric embedding in Euclidean six-space for three-dimensional metrics with $R=\nabla R=0$ at a point, provided some mixed quadratic curvature component has rank at least two. For any fixed nonzero quadratic term, the exceptional jets left by our tests have codimension at least thirty in metric orders five through seven. A multiplier on a saddle loop reconciles opposite drifts on the loop and at its equilibrium. Even at infinite order we treat $R=\omega(t)A$, where $t$ is one coordinate, $A$ is smooth and nonzero at the point, and $\omega$ may change sign arbitrarily often. We use three reference curves with the same prescribed acceleration. When $A$ has rank at least two, the scalar factor can depend on all three coordinates.
+We study smooth local isometric embeddings of three-manifolds in Euclidean six-space at points where $R=\nabla R=0$. One mixed quadratic curvature component of rank at least two suffices. At any fixed nonzero quadratic term, the exceptional jets left by our tests have codimension at least thirty in metric orders five through seven. The proof treats a saddle loop with opposite drifts on the loop and at the equilibrium. At infinite order we allow $R=\omega(t)A$ for an arbitrary signed profile in one coordinate and any smooth tensor $A$ nonzero at the point. If $A$ has rank at least two there, the scalar factor may depend on all three coordinates. A radial construction gives further tests in two transverse variables. These include a curve of flat points without a smooth scalar factorization and two crossing sheets of infinite-order zeros with alternating sectional signs.
+
 \section{Which curvature zeros allow a local embedding?}
 
 Let $V=T_oM$ and take the curvature sign for which the Gauss equation gives
@@ -155,6 +156,55 @@ The only possibly nonzero curvature entries up to symmetry are $R_{tatb}=-b_0\pa
 
 In the scalar equation an arbitrary profile presents two difficulties. Its derivative can have either sign and can be much larger than its value. Also a multiplier that uses the profile as a positive energy changes sign at each simple zero. We choose the reference immersion so that a derivative \emph{along} each layer measures the size of a nonvanishing coefficient. The three accelerations needed for this can in fact be taken equal. A smooth multiplier then cancels the term linear in the profile and retains its square. The estimate gives two transverse derivatives, one in each of two directions, with no compactness in the third. A possible loss of compactness leads to a two-variable wave equation on a flat interval. The endpoints give Dirichlet data, and compact support gives zero initial data in the other variable.
 
+\subsection{Curvature depending on two transverse variables}
+
+A second coordinate changes the problem even for a scalar factor. Consider
+\[
+ f(t,s)=t^4+s^{10}, \qquad
+ f(t,s)=\exp\big(-1/(t^2+s^2)\big).
+\]
+In either example the zero set in three dimensions is a curve. No regular coordinate can straighten it into a layer. In the second example the Taylor expansion at every point of the curve is zero. Even the signs can vary across intersecting sheets, as for
+\[
+ f(t,s)=\rho(t)\rho(s),\qquad
+ \rho(t)=\begin{cases}\sg(t)e^{-1/t^2},&t\ne0,\\0,&t=0.\end{cases}
+\]
+Every small coordinate box about the origin meets four components of the nonzero set. We give two tests which include all three examples. Section~\ref{sec:twotests} gives metrics realizing them, including metrics without a smooth scalar factorization.
+
+In a chart $(y,w)=(t,s,w)$ centered at $o$ put
+\[
+       r=|y|,\qquad D=t\partial_t+s\partial_s,\qquad
+       J=s\partial_t+t\partial_s .
+\]
+Use component derivatives in this chart. In the next two theorems assume \eqref{eq:van}.
+
+\begin{theorem}\label{th:transverse}
+Let $Q=\pm R(\partial_t,\partial_s,\partial_t,\partial_s)$. Suppose that $U=U(y)$ is smooth, $U(0)=0$, $U(y)>0$ for $y\ne0$, and, for constants $c,C>0$,
+\begin{equation}\label{eq:transverse}
+ (2+D)Q\ge cU,\qquad
+       |R|+|DR|+r(|\partial_s R|+|\partial_w R|)\le C U .
+\end{equation}
+Then $g$ admits a smooth local isometric embedding into $\R^6$ at $o$.
+\end{theorem}
+
+The derivative bound singles out one of the two transverse variables. For $t^4+s^{10}$ the quotient $r|f_t|/f$ is unbounded along $s>0$, $t=s^{5/2}$, whereas $r|f_s|/f$ stays bounded. This distinction matters even when the two orders of vanishing differ by only two.
+
+\begin{theorem}\label{th:twosigned}
+Let $R=f(t,s)A(t,s,w)$ for smooth factors with $A(o)\ne0$. Suppose, after a possible change of sign of both factors, that either of the following conditions holds.
+\begin{enumerate}
+\item $U=Jf$ satisfies $|f|+r|\partial_y f|\le C U$.
+\item $U=\partial_t f\ge0$ and $|f|+|s\partial_s f|=o(U)$ at the origin.
+\end{enumerate}
+The little-oh bound requires vanishing on the zero set of $U$. In either case assume that $U>0$ almost everywhere in a neighborhood and
+\begin{equation}\label{eq:raymean}
+                  \int_0^1 \tau |f(\tau y)|\,\dx\tau\le C U(y).
+\end{equation}
+Then $g$ admits a smooth local isometric embedding into $\R^6$ at $o$.
+\end{theorem}
+
+At rank one the use of a function of two variables is natural. Flowing a transverse disc by just one nonzero column in the Bianchi argument of Section~\ref{sec:layers} gives precisely this form, with a smooth positive factor absorbed in $A$. The extra inequalities are restrictions on the function on the disc. In particular the two theorems leave the general rank-one case open.
+
+The main issue in trying a two-variable multiplier is the choice of frequency direction. A transverse plane field of the equation can be tilted even where the entire target metric is flat. Integrating the tilt along one fixed family of parallel lines can accumulate an error much larger than the curvature at the endpoint. We lift radial segments instead. The first inequality of \eqref{eq:transverse} controls the resulting integral exactly. The estimate uses the momenta of the lifted fields, so that the only transverse derivative of their tilt that enters is a bracket. At a sign change the other difficulty is algebraic. The three kinetic forms have to come from a single frame, while the potential terms in the three equations have alternating signs. Two nearly coincident slopes and a third slope of opposite sign allow all three strict inequalities.
+
 \subsection{The three double characteristics}
 
 Bryant, Griffiths and Yang \cite{bgy} developed the characteristic geometry of the reduced isometric embedding system. At nonzero curvature, Nakamura and Maeda \cite{nm} obtained a three-dimensional smooth local embedding by choosing regular characteristics. At a curvature zero with $\nabla R(o)\ne0$, Poole \cite{poole,thesis} used the derivative in the base variables to restore real principal type. Recent work of Long \cite{long} in dimension four and Yang and Wang \cite{yw} in dimensions at least five gives optimal smooth local embeddings even at flat points. Their higher-dimensional setting allows different choices of the second fundamental form. In dimension two a recent preprint \cite{oa} constructs a smooth metric flat to all orders with no smooth local immersion in three-space. The scalar Darboux equation used there comes from codimension one. Our three-dimensional system has three normal directions and a cubic characteristic polynomial. For the three-dimensional data used here, the reduced determinant at the base point is a product of three real linear forms. At its three projective double points both the frequency and base derivatives vanish under \eqref{eq:van}.
@@ -186,7 +236,7 @@ At higher order the normalized model is $q=\nu_1\nu_2+Q(x)$, with $Q$ homogeneou
 
 Finally, at a crossing of high order a very small perturbation of the immersion may destroy the leading form. We solve the linearized problem at immersions with an exactly prescribed jet. We choose the initial data of the iteration so that the running approximations remain close enough to this jet at every scale. The choice uses the tail of the series of corrections, as explained in Section~\ref{sec:fiber}.
 
-The proof separates the geometric and analytic questions. The frame arguments in Sections~\ref{sec:frame} and~\ref{sec:cubic} can be read before any analysis. Sections~\ref{sec:jet}--\ref{sec:scalar} give the reduced system. For the fixed-loss estimates one can then go directly to Section~\ref{sec:large}, using the ordinary patches of Section~\ref{sec:low}. The treatment of the real cubic well starts in Section~\ref{sec:oval}. These finite-jet cases enter the same correction estimate, Corollary~\ref{cor:solve}. The plane of cubic zeros is treated in Sections~\ref{sec:planeframe} and~\ref{sec:plane}. The proof of Theorem~\ref{th:profile} starts in Section~\ref{sec:layers}. It uses the reduction in Sections~\ref{sec:jet}--\ref{sec:scalar}, the ordinary patches of Section~\ref{sec:low}, the calculus in Sections~\ref{sec:large} and~\ref{sec:quant} and a variant of the iteration in Section~\ref{sec:iteration}.
+The proof separates the geometric and analytic questions. The frame arguments in Sections~\ref{sec:frame} and~\ref{sec:cubic} can be read before any analysis. Sections~\ref{sec:jet}--\ref{sec:scalar} give the reduced system. For the fixed-loss estimates one can then go directly to Section~\ref{sec:large}, using the ordinary patches of Section~\ref{sec:low}. The treatment of the real cubic well starts in Section~\ref{sec:oval}. These finite-jet cases enter the same correction estimate, Corollary~\ref{cor:solve}. The plane of cubic zeros is treated in Sections~\ref{sec:planeframe} and~\ref{sec:plane}. The proof of Theorem~\ref{th:profile} starts in Section~\ref{sec:layers}. It uses the reduction in Sections~\ref{sec:jet}--\ref{sec:scalar}, the ordinary patches of Section~\ref{sec:low}, the calculus in Sections~\ref{sec:large} and~\ref{sec:quant} and a variant of the iteration in Section~\ref{sec:iteration}. Theorems~\ref{th:transverse} and~\ref{th:twosigned} use the same modification of the coframe and a different choice of momenta in Sections~\ref{sec:gauge} and~\ref{sec:twotests}.
 
 
 \section{A common frame for the three crossings}\label{sec:frame}
@@ -3636,6 +3686,268 @@ Use the same $S,n_j,L_j,A_j$ and $256$ corrections in a block. For $e_j=g-\gamma
 for sufficiently large $N$. Extend $Y$ from the \emph{fixed} ball $D$ and truncate at $L_j$. Thus all correction bounds are on the original scale, and the metric error estimate \eqref{eq:iteration} holds on $D_\rho$ with the same exponents. No loss is repeated from scaling the domain. The thresholds used in increasing $A$ are independent of $N_0$ once the initial error bound holds. The convergence argument of Section~\ref{sec:iteration} gives a smooth limit inducing $g$ throughout $D_\rho$. A projection to three coordinates again gives local injectivity. This proves both Theorems~\ref{th:layers} and~\ref{th:profile}.
 \end{proof}
 
+\section{Radial transport at a curve of curvature zeros}\label{sec:gauge}
+
+We prove Theorems~\ref{th:transverse} and~\ref{th:twosigned}. All charts can be restricted to small fixed boxes. Until we choose the frames, suppose that the projections to the $y$ plane of any two of the three initial vectors $e_l$ are independent and that $\dx t(e_l)>0$. Rescale the vectors to have $\dx t(e_l)=1$. A positive rescaling of the two projected vectors at a crossing multiplies their kinetic form by a positive factor, which will be harmless.
+
+Use the reference of Section~\ref{sec:flat} and the modified system of Section~\ref{sec:layers}, including \eqref{eq:newbracket} and \eqref{eq:moderr}. In that construction the two coordinates supplementary to $t$ are now $(s,w)$. The modification uses just Gauss, Codazzi and the three transports, without any layer hypothesis. The estimates on the tetrahedron therefore still apply. All choices of frame in this section are fixed before restricting the neighborhood of the reference and the boxes. We may make the modified frame as close as desired in value to the chosen frame, by the transport formula. The construction of the coordinates below has the bounds \eqref{eq:layergrowth} by the same flow argument.
+
+\subsection{Lifting a ray}
+
+Fix the $i$th crossing. Use the modified frame for the plane field
+$\mathcal H=\operatorname{span}(\widehat E_j,\widehat E_k)$.
+The projection of this plane onto the $y$ coordinates is invertible near the origin. Write its two lifts of the coordinate fields as $\partial_a+C_a\partial_w$, $a=1,2$. Introduce a coordinate $z$ by lifting straight segments from $y=0$. Specifically, $w(y,z)$ is the value at $\tau=1$ of the solution
+\[
+       w'(\tau)=\sum_a y_a C_a(\tau y,w(\tau)),\qquad
+                      w(0)=\pm z.
+\]
+We choose the sign so that $\widehat E_i z>0$ at the origin. The inverse function theorem applies uniformly, since the derivative in $z$ at $y=0$ is $\pm1$. In the resulting coordinates the lifts and their bracket are
+\[
+ X_a=\partial_a+B_a\partial_z,\qquad [X_a,X_b]=F_{ab}\partial_z,\qquad
+ F_{ab}=\partial_aB_b-\partial_b B_a+B_a\partial_zB_b-B_b\partial_zB_a .
+\]
+Radial lifting gives $\sum_a y_aB_a=0$. Consequently
+\begin{equation}\label{eq:radialgauge}
+  (1+D)B_b=\sum_a y_a F_{ab},\qquad
+      B_b(y,z)=\sum_a y_a\int_0^1\tau F_{ab}(\tau y,z)\,\dx\tau .
+\end{equation}
+The terms involving $\partial_z$ cancel in the contraction. This avoids differentiating a component of $R$ in the potentially expensive direction $\partial_t$.
+
+In the two theorems, respectively, set $W=\sqrt U$ and $W=U$. We claim
+\begin{equation}\label{eq:gaugesize}
+ \begin{aligned}
+ |R|+|F_{ab}|&\le C U,&
+       |\partial_z R|+|\partial_z F_{ab}|&\le C W,\\
+ |B|&\le C r U,& |\partial_z B|&\le C r W .
+ \end{aligned}
+\end{equation}
+Here $R$ denotes its original components evaluated in the new chart. The bracket is a smooth linear combination of those components by \eqref{eq:newbracket}. Indeed derivatives on the coefficients expressing the lifts in the frame stay in the plane, and projection along the plane onto $\partial_z$ kills them. For Theorem~\ref{th:twosigned} the bracket is thus $f$ times a smooth function. The bounds follow from \eqref{eq:raymean} since the $y$ coordinates have been kept fixed. For Theorem~\ref{th:transverse} apply the Taylor estimate of \eqref{eq:rootbound} in $w$ to $CU\pm R_{abcd}$, obtaining $|\partial_w R|\le C'\sqrt U$. The integral needed in \eqref{eq:radialgauge} satisfies
+\begin{equation}\label{eq:gaugeintegral}
+ c\int_0^1\tau U(\tau y)\,\dx\tau
+    \le \int_0^1\tau (2+D)Q(\tau y,0)\,\dx\tau
+    =Q(y,0)\le C' U(y).
+\end{equation}
+The identity integrates the derivative of $\tau^2Q(\tau y,0)$. The use of a common $U(y)$ permits us to work at $w=0$ here even though the lifted segment has varying $w$. Cauchy--Schwarz controls the integral of $\sqrt U$ by $C\sqrt{U(y)}$. This proves \eqref{eq:gaugesize}.
+
+\subsection{The lifted momenta}
+
+Write $\zeta=\xi_z$, $\nu=\xi_y/\zeta$ and
+\[
+       \mu_a=\xi(X_a)/\zeta=\nu_a+B_a,\qquad
+       l_b=(\widehat E_b t,\widehat E_b s)^{\mathsf T},\qquad
+       e=\widehat E_i z-l_i\cdot B .
+\]
+On a small fixed box $e$ is bounded away from zero and positive. In \eqref{eq:scalar} the three momenta divided by $\zeta$ are
+\[
+      \sigma/\zeta=e+l_i\cdot\mu,\qquad
+       \eta_j/\zeta=l_j\cdot\mu,\qquad
+       \eta_k/\zeta=l_k\cdot\mu.
+\]
+Use $\bar c$ as in the modified system. Use the $z$ frequency weight and the ratio $|\sigma/\zeta|^{-3/2}$ as in \eqref{eq:signedb}, and sandwich the scalar operator between the factors $e^{1/2}$. Denote the new principal symbol by $p=\zeta q(y,z,\mu)$. All derivatives of $q$ in the base variables below hold $\mu$ fixed unless explicitly indicated otherwise. We have
+\begin{equation}\label{eq:liftedschur}
+\begin{aligned}
+ q&=\mu^{\mathsf T}T(x)\mu+P(x)+E,\qquad
+ T(x)=\tfrac12(l_jl_k^{\mathsf T}+l_kl_j^{\mathsf T}),\\
+ P&=\frac{e^2}{|b_i|^2}R(E_i,E_j,E_i,E_k),\\
+ E&=O\big(|\mu|^3+|\mu||R|+|R|^2\big),\qquad
+             E_\mu=O(|\mu|^2+|R|).
+\end{aligned}
+\end{equation}
+As in \eqref{eq:accvalue} the frame in the measurement $P$ is the original one at the linearizing immersion. The remainder is a sum of products of the displayed degrees with smooth coefficients. This follows by Taylor expansion in $\mu$ and the curvature entries using the implicit equation for $\bar c$. Thus a derivative of a coefficient is bounded, while a derivative on $R$ costs one differentiated component.
+
+The imaginary coefficient $b_D$ satisfies
+\begin{equation}\label{eq:liftedb}
+       |b_D|\le C(|\mu|+U)+C_S(|\mu|^2+W).
+\end{equation}
+Indeed at $\mu=0$ the calculation with $-3\log|\sigma|/2$ in \eqref{eq:signedb} cancels $\widehat E_i\bar c_i$ without a bound on its size relative to $U$. Away from there the change costs $O(|\mu|)$ by smoothness. The terms from the $z$ frequency weights and the remaining logarithm use a derivative of $q/e$ in $z$ at fixed $\nu$, bounded by $C(|\mu|^2+W)$ by \eqref{eq:gaugesize} and \eqref{eq:liftedschur}, including the term from $\partial_z B$. As before, the coefficient at order $-1$ stays real.
+
+\subsection{An affine vector field for each crossing}
+
+Let $V(y)=v_0+Ly$ be a two-vector. Write $X_V=\sum_a V_a X_a$ and put $G_0=V\cdot\mu$. We record the exact identity
+\begin{equation}\label{eq:liftedbracket}
+\begin{aligned}
+ H_pG_0={}&\mu^{\mathsf T}Lq_\mu-X_V q
+          +\sum_{a,b}V_a F_{ba}\partial_{\mu_b}q\\
+     &+(V\cdot \partial_z B)(q-\mu\cdot q_\mu)
+          +G_0(\partial_z q+\partial_z B\cdot q_\mu).
+\end{aligned}
+\end{equation}
+For instance $\{\mu_b,\xi(X_a)\}=F_{ba}-\mu_b\partial_z B_a$ and $H_p\log|\zeta|=-(\partial_z q+\partial_zB\cdot q_\mu)$. The formula follows by applying the product rule to $V\cdot\xi(X)/\zeta$. A test linear in the coordinate momenta instead would have produced uncontrolled derivatives of the individual $B_a$.
+
+Let $T_*$ be the matrix in \eqref{eq:liftedschur} evaluated using the prescribed projected vectors at the origin. For a real constant $a$ we will arrange
+\begin{equation}\label{eq:affinetest}
+ \begin{split}
+       L T_*+T_* L^{\mathsf T}+aT_*&>0,\\
+     |X_V R|&\le C U,\qquad aP-X_V P\ge c_1 U .
+ \end{split}
+\end{equation}
+The derivative $X_V$ of the original components is taken along the lift, so in the initial chart it includes $(V\cdot C)\partial_w$. In the first theorem $v_0=0$. In the second theorem we will have $v_0=0$ or be able to take it arbitrarily small with $L,a$ and the kinetic bound fixed.
+
+Here is the deduction of the estimate in the cases we use. With $v_0=0$, \eqref{eq:liftedbracket} gives
+\begin{align}
+ H_p G_0+a q={}&
+     \mu^{\mathsf T}(LT+TL^{\mathsf T}+aT-X_V T)\mu
+           +aP-X_V P +o(|\mu|^2+U).\label{eq:liftedmain}
+\end{align}
+Indeed derivatives of the remainder in \eqref{eq:liftedschur} along $X_V$ cost at most $C(|\mu|^3+|\mu|U+U^2)$. The bracket term costs $O(|V|U(|\mu|+U))$. The last two terms of \eqref{eq:liftedbracket} cost at most $C|V|(|\mu|^2+U)$, using $|\mu|\sqrt U\le (|\mu|^2+U)/2$. In the second theorem $W=U$, so those last two terms are $o(|\mu|^2+U)$ even for fixed bounded $V$. Thus \eqref{eq:liftedmain} also holds for the small nonzero $v_0$ there. The term $X_V T$ is small by shrinking the box and, where needed, first taking $v_0$ small. All these estimates are uniform in the linearizations and in sufficiently small $\rho$.
+
+Adding the imaginary term with the first bound $C(|\mu|+U)$ of \eqref{eq:liftedb} costs at most $C' |V||\mu|^2+O(|\mu|U)$, which is absorbed in the same way. The choice of $v_0$ for the kinetic errors uses no lower bound on $c_1$ in \eqref{eq:affinetest}. Next put
+\[
+        H(u)=\sinh(Mu)/M,\qquad G=H(G_0),\qquad A_0=aH'(G_0).
+\]
+After division by $H'(G_0)$ the remaining imaginary term costs
+\[
+              2C_S(|\mu|^2+W)\min(|V||\mu|,1/M).
+\]
+When $W=U$ take $M$ sufficiently large. For $W=\sqrt U$, use $V=O(r)$ on $r<r_S$ for a sufficiently small $r_S>0$ at this fixed $S$. On the rest of the closed box $U$ has a positive minimum, so increasing $M$ suffices there too. In particular no neighborhood depends on the final choice of $S$. This proves \eqref{eq:coerce} with right side $c_S(|\nu|^2+U)$ by \eqref{eq:gaugesize}. Quantization uses this last smooth expression, even when $\sqrt{U}$ has no derivative.
+
+\subsection{Excluding an endpoint defect on a disc}
+
+We use the proof of the endpoint estimate of Section~\ref{sec:endpoint} through \eqref{eq:wbound}, with $U(y)$ in place of $\Omega$. We detail the changes. The three new charts have the same uniform bounds as \eqref{eq:layergrowth}. The transformed axis is within $O(rU)$ of the $z$ momentum axis. Hence the cutoff separation, the weight comparison and the ordinary patch argument through \eqref{eq:zone} apply with fixed angular gaps after restricting the box. The principal off-blocks divided by $\zeta$ are $O(|\nu|+U)$. The lower-order calculation uses the same order-zero ratio and real order $-1$ term as in \eqref{eq:signedb}. For the scalar unknown $Y$ the energy and the Fefferman--Phong estimate bound $\nu(D)Y$ and $\sqrt U\,Y$ in $L^2$. In particular $UY$ is bounded. In moving back through the elliptic factors commute the two frequency multipliers for $\nu$ and the smooth multiplication $U$ at a cost of order $-1$. This gives the bounds on $\nu(D)X_i$ and $U X_i$ required for reconstruction and for \eqref{eq:wbound}. There is no commutator with $\sqrt U$.
+
+A failure sequence therefore gives compactly localized functions $w_n$ with
+\[
+    \liminf\nn{w_n}>0,\qquad
+      \nn{w_n}_{L^2_z H^1_y}\le C_S,\qquad
+                \nn{U(y)w_n}\longrightarrow0.
+\]
+For each $\epsilon>0$ and the fixed transverse rectangle $D_0$ one has
+\[
+        \nn h_{L^2(D_0)}
+              \le\epsilon\nn h_{H^1(D_0)}+
+                        C_\epsilon\nn{Uh}_{L^2(D_0)} .
+\]
+Otherwise functions of unit $L^2$ norm with bounded $H^1$ norm and $Uh\to0$ have a subsequence converging strongly to a nonzero $L^2$ function supported on $\{U=0\}$. This contradicts positivity almost everywhere. Apply the inequality at each $z$, take the $L^2$ norm in $z$ and then let $\epsilon$ decrease to zero. This contradicts the lower bound. Thus Proposition~\ref{prop:large} holds for the modified system with $\beta=1$, without a jet constraint, on the same kind of fixed ball as in Section~\ref{sec:layiter}. Once \eqref{eq:affinetest} is verified, that section gives the smooth embedding.
+
+\section{Choosing the three transverse tests}\label{sec:twotests}
+
+\subsection{A one-sided measurement}
+
+For Theorem~\ref{th:transverse} start with $p=\partial_t$, $d=\partial_s$. Take the three vectors $p+\beta_l d$ for distinct real numbers $\beta_l$. Perturb just one vector a small amount along $\partial_w$ to give a basis. The projections remain $(1,\beta_l)$. For the limiting coplanar vectors, let
+\[
+ R(e_i,e_j,e_i,e_k)=\kappa_i Q,\qquad
+          \kappa_i=\pm(\beta_j-\beta_i)(\beta_k-\beta_i),
+\]
+where the common sign is that in the definition of $Q$. Set $\epsilon_i=\sg(\kappa_i)$. At the $i$th crossing put $b=(\beta_j+\beta_k)/2$, $h=|\beta_j-\beta_k|/2$. In coordinates $(t,s')=(t,s-bt)$ the kinetic form on the dual is
+\[
+                         u^2-h^2v^2.
+\]
+Choose a large fixed $M>0$ and put
+\[
+       V=-\epsilon_i M D-s'\partial_{s'},\qquad
+                         a=2\epsilon_i M+1 .
+\]
+Here and below we identify the two-vector $V$ with its vector field on the plane. The multiple of $D$ and the term $2\epsilon_i M$ cancel in the kinetic matrix. The rest gives exactly $u^2+h^2v^2$. The matrix inequality is preserved on returning to the original coordinates by congruence.
+
+For the potential, first use the limiting measurement, differentiating at fixed $w$. We have
+\begin{equation}\label{eq:shearvirial}
+ (a-V)(\kappa_i Q)=
+  M|\kappa_i|(2+D)Q+\kappa_i(Q+(s-bt)\partial_s Q).
+\end{equation}
+The first term is bounded below by $cM|\kappa_i|U$, while the second costs at most $C_i U$. Fix $M$ to obtain a strict bound at all three crossings. The shear has put the extra transverse derivative entirely in the $s$ direction.
+
+We justify passing to the actual $P$ in \eqref{eq:liftedschur}. First take the perturbation along $\partial_w$ small. For the original frame at the center and the corresponding plane lifts, its effect on the measurement and on the part of its derivative falling on $R$ is small relative to $U$. Indeed the lift coefficients $C_a$ in the original coordinates tend to zero, and $|V|\le C_M r$, $r|\partial_w R|\le C U$. The horizontal derivatives use just $D$ and $(s-bt)\partial_s$. With the perturbation fixed, the prefactor $e^2/|b_i|^2$ is positive and bounded below. Now take the frame values close enough to the perturbed ones to preserve the bound. Derivatives on all smooth coefficients, including the prefactor, cost $O(rU)$ with constants allowed to depend on the chosen basis. Shrinking the box thus gives both remaining inequalities in \eqref{eq:affinetest}. In this order of choices no uniform lower bound on $e$ at the coplanar limit is required. This proves Theorem~\ref{th:transverse}.
+
+\subsection{Two sheets crossing with a change of sign}
+
+For Theorem~\ref{th:twosigned} choose constant $p,d$ projecting to $(1,0),(0,1)$ such that $A(o)(p,d,p,d)\ne0$. The algebraic curvature symmetries hold by continuity from the nonzero set of $f$, which is dense since $U>0$ almost everywhere. Sectional values determine the tensor and planes transverse to $\partial_w$ are dense. Taking the lifts of the coordinate vectors in such a plane gives the claim.
+
+Treat the first condition of Theorem~\ref{th:twosigned}. We may take $A(o)(p,d,p,d)>0$. If needed reflect $s$, taking the new scalar to be $-f(t,-s)$ and changing the tensor by the compensating sign as well as the coordinate transformation. This preserves the sign of $Jf$ at corresponding points. The sign of the limiting coefficient at the three crossings for increasing slopes is now
+\[
+                           \sigma_1=1,\quad\sigma_2=-1,\quad\sigma_3=1 .
+\]
+We would like to take $V=-\sigma_i J$ to give the required sign in $-V f$. At the middle crossing this choice can fail the kinetic inequality. The following small changes suffice. Take
+\[
+            (\beta_1,\beta_2,\beta_3)=(-1-\eta,-1,1),
+                 \qquad 0<\eta<1 .
+\]
+As before, perturb one of $p+\beta_l d$ a small amount in the $w$ direction. At crossing $i$ use $a=0$, $V=Ly$ with
+\begin{equation}\label{eq:threeL}
+ L=\begin{pmatrix}-\delta_i/2&-\sigma_i\\
+              -\sigma_i m_i&\delta_i/2\end{pmatrix},
+ \qquad (m_1,m_2,m_3)=(1,1+\eta,1+\eta),\qquad
+     (\delta_1,\delta_2,\delta_3)=(-\eta,-2\eta,0).
+\end{equation}
+The projected kinetic form is $(u+\beta_j v)(u+\beta_k v)$ with $j<k$. Its two null covectors are $n_b=(-\beta_b,1)^{\mathsf T}$, $b=j,k$. The mixed entry of $LT_*+T_* L^{\mathsf T}$ in this basis vanishes because it is $\tr L$ times the mixed entry of $T_*$. The two diagonal entries are
+\[
+ (\beta_k-\beta_j)P_i(\beta_j),\qquad
+       -(\beta_k-\beta_j)P_i(\beta_k),\qquad
+ P_i(x)=\sigma_i(x^2-m_i)+\delta_i x .
+\]
+The pairs $(P_i(\beta_j),P_i(\beta_k))$ in order are
+\[
+    (\eta,-\eta),\qquad
+    (\eta+\eta^2,-\eta),\qquad
+    (\eta+\eta^2,-\eta).
+\]
+This proves strict positivity, including at the middle crossing.
+
+In the potential, $P=d_i f$ with $d_i$ smooth and of sign $\sigma_i$ after choosing the perturbation and the frame neighborhood small enough. Before those choices, fix $\eta$ so small that
+\[
+       -\sigma_i V f=Jf+O(\eta r|\partial_y f|)\ge U/2 .
+\]
+The constants in this estimate involve no inverse frame. For the fixed frame, differentiating $d_i$ along $X_V$ costs $O(r)$, so the resulting term is $O(rU)$. The derivative of the tensor $R$ along the lift is $O(U)$ by the same calculation. This proves \eqref{eq:affinetest}.
+
+\subsection{One increasing derivative}
+
+For the second condition take vectors $a_l p+d$ with distinct positive $a_l$, perturbed as before and normalized by their $t$ components. Again $P=d_i f$ with $d_i$ bounded away from zero and of fixed sign $\sigma_i$ at each crossing. With $b=(a_j+a_k)/2$ and $h=|a_j-a_k|/2$, use coordinates $(t',s)=(t-bs,s)$. The kinetic form in these coordinates is a positive multiple of $v^2-h^2u^2$. Take $a=0$ and
+\[
+        V=-\sigma_i\lambda\partial_{t'}-t'\partial_{t'}+s\partial_s
+                   \quad\text{in the new coordinates}.
+\]
+The kinetic test gives the same positive multiple of $2(v^2+h^2u^2)$. Fix $\lambda>0$ small enough for the kinetic errors in Section~\ref{sec:gauge}. In the original chart
+\[
+     V f=(-\sigma_i\lambda-t+2bs)f_t+s f_s
+                 =-\sigma_i\lambda U+o(U).
+\]
+The derivatives of the coefficients multiply $f=o(U)$. This gives \eqref{eq:affinetest}, with a positive lower bound allowed to depend on $\lambda$, completing Theorem~\ref{th:twosigned}.
+
+\subsection{Metrics with a curve of flat points}
+
+The hypotheses concern actual three-dimensional metrics. To see the range of examples, write
+\[
+ I_s h(t,s)=\int_0^s h(t,u)\,\dx u,\qquad
+ b=1-(1+w) I_s^2 f,\qquad
+ g=b^2\dx t^2+\dx s^2+\dx w^2 .
+\]
+On a small neighborhood $b$ is positive. The curvature matrix on the two sections $ts,tw$ is
+\begin{equation}\label{eq:discmetric}
+       -b\,\partial^2_{s,w} b
+            =b\begin{pmatrix}(1+w)f&I_s f\\ I_s f&0\end{pmatrix}
+\end{equation}
+and the row and column for $sw$ are zero. This follows from $\Gamma^t_{ta}=b_a/b$, $\Gamma^a_{tt}=-bb_a$ for $a=s,w$, and $\Gamma^t_{tt}=b_t/b$. In particular the curvature matrix has rank two wherever $I_s f\ne0$.
+
+First let $f=t^{2k}+s^{2l}$ for $1\le k\le l$, or let $f=e^{-1/r^2}$, extended by zero. In both cases use $U=(2+D)f$. Then
+\[
+ |f|+|Df|+r|f_s|\le C U .
+\]
+For powers use $|t||s|^{2l-1}\le |t|^{2l}+|s|^{2l}$ and $|t|^{2l}\le |t|^{2k}$ locally. In the exponential example $U=2(1+r^{-2})f$. Also $U$ is nondecreasing in $|s|$ near zero at fixed $t$, so $|I_s f|+|D I_s f|\le C|s|U$ by $D I_s f=I_s(1+D)f$. Thus the upper bound in \eqref{eq:transverse} holds. For $Q=b(1+w)f$ one has
+\[
+             (2+D)Q=(1+w)(b U+(Db) f)\ge c U
+\]
+on a small box. This proves the embedding assertion for both metrics.
+
+In the exponential example no expression $R=\widetilde f A$ with smooth factors and $A(o)\ne0$ is possible. Indeed $|I_s f|\le |s| f$ so the limiting direction of the curvature matrix has only the first diagonal entry. A factorization would make $(I_s f)/f$ smooth, since the corresponding entry of $A$ would be nonzero at the center. On $s=0$, $t\ne0$, the $s$ derivative of this quotient is one. On $t=0$ the quotient is $O(|s|^3)$ by the change of variables $u^{-2}=s^{-2}+v$ in the integral for $s>0$ and by symmetry. Thus its $s$ derivative at the origin would have to be zero.
+
+\subsection{Four components separated by two flat sheets}
+
+Now let $f=\rho(t)\rho(s)$ as in the introduction. For $ts\ne0$,
+\[
+ J f=2|f|\left(\frac{|s|}{|t|^3}+\frac{|t|}{|s|^3}\right).
+\]
+If $|t|\le |s|$ the first term controls $r|\partial_y f|$ up to a constant, and for $|s|\le |t|$ use the second. In both cases $|f|\le C J f$ and \eqref{eq:raymean} follows from monotonicity of the absolute value on each ray. The signed factorization required in Theorem~\ref{th:twosigned} holds for \eqref{eq:discmetric}. Indeed
+\[
+ \frac{I_s f}{f}
+     =\frac{s^3}{2}\int_0^\infty e^{-v}(1+s^2v)^{-3/2}\,\dx v
+\]
+off the axes. Substitution gives the formula on both sides of zero. Differentiation under the integral, dominated at each order by a polynomial in $v$ times $e^{-v}$, gives a smooth extension. All curvature derivatives vanish on either sheet. On their complement the $ts$ section has the sign of $ts$.
+
+For $f=t^m s^n$ with $m,n\ge1$ and at least one odd, the quotient $I_s f/f=s/(n+1)$ extends smoothly as well. When both exponents are odd,
+\[
+             J f=t^{m-1}s^{n-1}(m s^2+n t^2)
+\]
+satisfies the first condition. For odd $m$ and even $n$ use the second, since $|f|+|sf_s|=(n+1)|t|f_t/m$. When $m$ is even and $n$ odd interchange $t,s$ in that test. In all three cases \eqref{eq:raymean} follows by homogeneity. These examples satisfy \eqref{eq:van} and complete the applications.
+
 \section{Changing the last coefficient}\label{sec:examples}
 
 Take $\ell=\dx x_3$ and let $A$ be the identity on the first two covector coordinates and zero on $\ell$. Prescribe
@@ -3651,7 +3963,7 @@ A third choice is $H=0$, still with $S=0$. Now the discriminant vanishes for eve
 \[
                   \cR_4=0,\qquad \cR_5=x_2^5(\pm A).
 \]
-Here $a=0$, $m=x_1$, $x_*=(0,1,0)$, so the polynomial in \eqref{eq:parabola5} is $(\lambda^2\pm1)A$. Both signs pass Proposition~\ref{prop:par5}. The minus sign gives two real roots and requires the perturbed saddle correction. With $\cR_5$ replaced by zero, the polynomial is $\lambda^2 A$. Arbitrary smooth completions of this last jet remain outside the tests.
+Here $a=0$, $m=x_1$, $x_*=(0,1,0)$, so the polynomial in \eqref{eq:parabola5} is $(\lambda^2\pm1)A$. Both signs pass Proposition~\ref{prop:par5}. The minus sign gives two real roots and requires the perturbed saddle correction. With $\cR_5$ replaced by zero, the polynomial is $\lambda^2 A$. This last jet gives no conclusion from the test on tangent parabolas.
 
 For an example of the two cusp scalings take instead $\cR_3|_W=x_1^3 A$. With the same choice of the upper block off $W$ we again have $S=0$. Set $\cR_4|_W=x_1 x_2^3 A$ to get $U=A$ and the first scaling. Set $\cR_4|_W=0$ and $\cR_5|_W=x_2^5 A$ to get $U=0$ and $V_0=A$, giving the second scaling. All the prescriptions through degree five use \eqref{eq:realize}, since nonlinear curvature terms from a metric perturbation of order four start in degree six.
 
@@ -3671,7 +3983,7 @@ with all other entries zero. This is possible by \eqref{eq:realize}. Now $A_{12}
 For the crossing $i=1$ and $z=1$ the potential $-Q$ has minimum $-36$ at zero. The two exits at $w=\pm\sqrt{13/2}$ both have height $25/4$. The compact ovals of nonnegative energy persist up to this common height. At the bottom of that energy range the mean of $F_z$ is positive, while at each exit it is $-25$. The choice of the zero of $6V-4e$ in Section~\ref{sec:plane} permits one test through this change of sign.
 
 \section*{Acknowledgment}
-Zirun Nie proposed the three-dimensional local isometric embedding problem as a long-term research goal. Astra, an OpenAI Codex assistant, developed the frame selection, the codimension argument, the estimates at the cubic wells and their repeated roots, the saddle multiplier, the quartic well estimate, the perturbed energy and cusp estimates, the acceleration construction, the signed profile estimate, the argument on flat intervals, the remaining estimates at the double characteristics and the two iterations, searched the literature, wrote the manuscript and designed the finite checks. These checks concern identities and numerical inequalities in the proof. The analytic arguments are given in the text.
+Zirun Nie proposed the three-dimensional local isometric embedding problem as a long-term research goal. Astra, an OpenAI Codex assistant, developed the frame selection, the codimension argument, the estimates at the cubic wells and their repeated roots, the saddle multiplier, the quartic well estimate, the perturbed energy and cusp estimates, the acceleration construction, the signed profile estimate, the argument on flat intervals, the radial transport and the transverse estimates, the remaining estimates at the double characteristics and the two iterations, searched the literature, wrote the manuscript and designed the finite checks. These checks concern identities and numerical inequalities in the proof. The analytic arguments are given in the text.
 
 \needspace{10\baselineskip}
 \begin{thebibliography}{10}
