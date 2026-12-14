@@ -1,0 +1,30 @@
+Accelerated reference: 2970 velocity pairs, level derivative, signed virial and 1212 saturation checks
+Tangent parabola normal form 2 2 3 sign -1 665 terms to weight 18
+Tangent parabola normal form 2 2 3 sign 1 665 terms to weight 18
+Tangent parabola normal form 6 4 9 sign -1 116 terms to weight 32
+Tangent parabola normal form 6 4 9 sign 1 116 terms to weight 32
+Tangent parabola normal form 10 6 15 sign -1 130 terms to weight 54
+Tangent parabola normal form 10 6 15 sign 1 130 terms to weight 54
+Quintic drift, opposite pole, perturbed energy, tangent jets, scale comparisons and cusp averages exact
+Coframe transport: 120 polynomial inputs. Layer multipliers, flat wave symbol and oscillating Hessian endpoints
+Saddle bridge: coordinate map, pole cancellation, smoothing discriminant, drift exact
+Repeated-root endpoint orders, triple-root weights and quantum error bounds
+Linear saddle lower bounds: 40100 exact grid pairs (diagnostic)
+Double-root frame signs, endpoint weights and rotating drift: exact
+Repeated-root normal forms to outer weight fourteen: 6 dense rational inputs each with 265 higher monomials
+Quartic plane normal forms to weight seven: 6 dense rational inputs each with 150 higher monomials
+Quartic period curvature, Euler and average identities. Binary quartic evaluation ranks on 289 pairs
+Homogeneous jet corrections, degrees 3 through 9: 1260 basis inputs
+Bianchi identities for the two primitive degrees: exact
+Frame limits: both cases. Binary Hamilton sign grid: 4913
+Curvature reconstruction, degrees 2 to 8: 609 basis inputs including all 24 cubic trace directions
+Every nonzero member of the example pencil has positive discriminant
+Inverse-potential derivative and averaged drift signs: 4251 rational cases
+Weight-ten normal forms: 12 exact inputs over 72 allowed monomials
+Mixed estimates: first 4,096 product lengths
+Oblique flat reference: Gram equalities for 759 velocity pairs
+Scalar Schur complement: polynomial identity in all six variables
+Even-order multiplier: all 1215 monomial inputs in degrees 4 to 22
+Tilted frequency, row normalization, oscillator and saddle identities
+Block estimates: all 1,024 affine inequalities for A >= 10000
+Maximum exponent excess at 10000: -3371/2

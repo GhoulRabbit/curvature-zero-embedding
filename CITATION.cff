@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this preprint."
+type: generic
+title: "Smooth isometric embedding in six dimensions at curvature zeros of three-manifolds"
+authors:
+  - family-names: Nie
+    given-names: Zirun
+version: "1.0"
+date-released: "2026-12-14"
+url: "https://ghoulrabbit.github.io/curvature-zero-embedding/"
+repository-code: "https://github.com/GhoulRabbit/curvature-zero-embedding"
