@@ -1,6 +1,6 @@
 # Smooth isometric embedding in six dimensions at curvature zeros of three-manifolds
 
-Zirun Nie · Qiuzhen College, Tsinghua University · 16 December 2026 · Version 3.0
+Zirun Nie · Qiuzhen College, Tsinghua University · 16 December 2026 · Version 3.1
 
 [Paper (PDF, 225 pages)](paper.pdf) · [Correction to §18 (PDF, 2 pages)](correction.pdf) · [Paper source](paper.tex) · [Correction source](correction.tex) · [Paper page](https://ghoulrabbit.github.io/curvature-zero-embedding/)
 
@@ -10,7 +10,7 @@ Can a smooth three-dimensional metric be locally isometrically embedded in Eucli
 
 At a double root with negative quartic coefficient (g < 0), the outer weight W<sub>b</sub> = r⁶η² has order twelve. The quotient W<sub>b</sub>/r¹⁰ tends to zero, so the earlier argument after (121) used an inadmissible initial test. The corrected proof starts with A₁₂ and descends through degrees 11, 10, 9, 8 and 7. Simple roots and the positive quartic case still start at degree ten.
 
-This repairs the proof of the −11/12 estimate in Proposition 16.1, used in §19 and in the mixed estimate of Proposition 25.1. The statements of the earlier theorems are unchanged. The [correction](correction.pdf) gives a family exposing the failure and the full descent. See also [§18.6](paper.pdf#page=80) and [§19](paper.pdf#page=83) in version 3.0.
+This repairs the proof of the −11/12 estimate in Proposition 16.1, used in §19 and in the mixed estimate of Proposition 25.1. The statements of the earlier theorems are unchanged. The [correction](correction.pdf) gives a family exposing the failure and the full descent. See also [§18.6](paper.pdf#page=80) and [§19](paper.pdf#page=83) in version 3.1.
 
 ## A test for arbitrarily high finite contact
 
@@ -55,6 +55,8 @@ The reduced characteristic geometry goes back to [Bryant, Griffiths and Yang](ht
 
 ## Verification and scope
 
+Version 3.1 adds [31 Lean theorems](lean/README.md) on the outer weight orders, the divergent old test, its finite replacement along the correction path and the descent to order seven. The localized inequalities used in the descent are analytic inputs. [Verification record](lean/checked.txt).
+
 Run `python -I verify.py` with Python 3.10 or newer. The [stand-alone program](verify.py) uses the standard library with assertions enabled. Its [recorded output](verification.txt) includes the earlier polynomial, frame, moment and iteration checks, 11,304 and 1,176 endpoint comparisons for the two later scalings, 159,598 comparisons for the power bounds, 78 explicit metrics and 112 fiber examples.
 
 For the correction, the program evaluates the counterexample family at 80 rational inputs, checks 110 moment orders and makes 264 Taylor remainder comparisons. Separate Codex reviews checked the change of initial weight, the nested cutoffs, the two added degrees and selected later estimates. These are finite tests and local proof reviews. The analytic estimates and nonlinear iteration have no complete independent verification or Lean formalization.
@@ -63,13 +65,15 @@ Zirun Nie proposed the problem as a research goal. Astra, an OpenAI Codex assist
 
 ## Earlier versions
 
+[Version 3.0](https://github.com/GhoulRabbit/curvature-zero-embedding/tree/2e87f36cc0c6c65708532bafc521db25bece168e) contains the corrected argument and the finite checks.
+
 [First version (1.0)](https://github.com/GhoulRabbit/curvature-zero-embedding/tree/db8e70601926418b9f39364d3a2201b3e802ca41) · [PDF 1.0](https://github.com/GhoulRabbit/curvature-zero-embedding/blob/db8e70601926418b9f39364d3a2201b3e802ca41/paper.pdf) · [§18, line 2188](https://github.com/GhoulRabbit/curvature-zero-embedding/blob/db8e70601926418b9f39364d3a2201b3e802ca41/paper.tex#L2188) · `db8e70601926418b9f39364d3a2201b3e802ca41`
 
 [Previous version (2.0)](https://github.com/GhoulRabbit/curvature-zero-embedding/tree/4a0294799558e21880911a3f3f9d056e77e8f2f3) · [PDF 2.0](https://github.com/GhoulRabbit/curvature-zero-embedding/blob/4a0294799558e21880911a3f3f9d056e77e8f2f3/paper.pdf) · [§18, line 2238](https://github.com/GhoulRabbit/curvature-zero-embedding/blob/4a0294799558e21880911a3f3f9d056e77e8f2f3/paper.tex#L2238) · `4a0294799558e21880911a3f3f9d056e77e8f2f3`
 
 ## Citation
 
-Zirun Nie. Smooth isometric embedding in six dimensions at curvature zeros of three-manifolds. Preprint, version 3.0, 16 December 2026. https://ghoulrabbit.github.io/curvature-zero-embedding/
+Zirun Nie. Smooth isometric embedding in six dimensions at curvature zeros of three-manifolds. Preprint, version 3.1, 16 December 2026. https://ghoulrabbit.github.io/curvature-zero-embedding/
 
 [Citation file](CITATION.cff) · [GitHub repository](https://github.com/GhoulRabbit/curvature-zero-embedding)
 
