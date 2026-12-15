@@ -1,43 +1,78 @@
 # Smooth isometric embedding in six dimensions at curvature zeros of three-manifolds
 
-Zirun Nie · Qiuzhen College, Tsinghua University · 14 December 2026 · Version 2.0
+Zirun Nie · Qiuzhen College, Tsinghua University · 16 December 2026 · Version 3.0
 
-[Paper (PDF)](paper.pdf) · [Paper page](https://ghoulrabbit.github.io/curvature-zero-embedding/) · [TeX source](paper.tex) · [First version](https://github.com/GhoulRabbit/curvature-zero-embedding/tree/db8e70601926418b9f39364d3a2201b3e802ca41) · [First PDF](https://github.com/GhoulRabbit/curvature-zero-embedding/blob/db8e70601926418b9f39364d3a2201b3e802ca41/paper.pdf)
+[Paper (PDF, 225 pages)](paper.pdf) · [Correction to §18 (PDF, 2 pages)](correction.pdf) · [Paper source](paper.tex) · [Correction source](correction.tex) · [Paper page](https://ghoulrabbit.github.io/curvature-zero-embedding/)
 
-## Can a smooth three-dimensional metric be locally isometrically embedded in six-space when both curvature and its first derivative vanish?
+Can a smooth three-dimensional metric be locally isometrically embedded in Euclidean six-space at a point where curvature and its first covariant derivative both vanish? This preprint gives sufficient conditions for the smooth Schläfli problem in dimension three. The general case remains open.
 
-Version 2.0 adds two tests for curvature depending on two transverse coordinates (Theorems 1.8 and 1.9, Sections 31 and 32). One includes a whole curve of infinite-order zeros, even without a smooth factorization. The other permits two intersecting sheets of infinite-order zeros with alternating sectional signs in the four complementary regions. The general case remains open.
+## Correction to §18 of versions 1.0 and 2.0
 
-The first question is what happens when curvature and its first derivative both vanish. Any mixed quadratic curvature component of rank at least two suffices for a local smooth embedding. For every fixed nonzero quadratic curvature term the set left open has codimension at least eleven in the fifth-order metric coefficients, nineteen in orders five and six together, and thirty in orders five through seven. At any prescribed fifth-order jet, at most 162 dimensions among the 168 sixth-order coefficients remain. In the common-square case with all six cubic restrictions zero, this last bound improves to 157.
+At a double root with negative quartic coefficient (g < 0), the outer weight W<sub>b</sub> = r⁶η² has order twelve. The quotient W<sub>b</sub>/r¹⁰ tends to zero, so the earlier argument after (121) used an inadmissible initial test. The corrected proof starts with A₁₂ and descends through degrees 11, 10, 9, 8 and 7. Simple roots and the positive quartic case still start at degree ten.
 
-Suppose the six restrictions to the plane are not all zero but have a common repeated root. For arbitrary sixth-order data, at most 210 dimensions remain in the 216 seventh-order coefficients. The new test follows a parabola along which every curvature component vanishes through degree four. If the root is exactly double, the term of degree five along the displaced parabolas works unless it is another perfect square times a constant matrix. At a triple root, any nonzero term of degree five on these curves suffices.
+This repairs the proof of the −11/12 estimate in Proposition 16.1, used in §19 and in the mixed estimate of Proposition 25.1. The statements of the earlier theorems are unchanged. The [correction](correction.pdf) gives a family exposing the failure and the full descent. See also [§18.6](paper.pdf#page=80) and [§19](paper.pdf#page=83) in version 3.0.
 
-At every higher finite order, a definite leading sectional polynomial in even order, or a definite directional derivative in odd order, suffices. The differentiating direction can be taken anywhere in the tangent space. Another test works even for some metrics where all sectional polynomials change sign.
+## A test for arbitrarily high finite contact
 
-If the curvature is a scalar function in one coordinate times a smooth tensor nonzero at the point, the scalar can have arbitrary signs, infinite order of vanishing and an arbitrary closed zero set. If the tensor has rank at least two at the point the scalar can depend on all three coordinates. Theorem 28.1 also treats examples with oscillating curvature direction, even with changes of rank.
+Write R<sub>j</sub> for the degree-j part of curvature in normal coordinates at the point o, where R(o) = ∇R(o) = 0. A mixed component of R₂ of rank at least two already suffices. Otherwise a nonzero R₂ has the form Aℓ². Put W = ker ℓ and let C be the restriction of R₃ to W.
 
-The paper also treats prescription of compatible finite jets at frames with hyperbolic pairs. Exceptional finite jets and the general case of curvature vanishing to infinite order remain open. This is a partial result on the smooth Schläfli problem in dimension three.
+**When C ≠ 0**, [Theorem 41.1](paper.pdf#page=189) gives a smooth local embedding if there is no smooth regular arc through o along which both R and ∇R vanish to infinite order at o. A square can persist through many successive curvature terms. Following its center and solving a transport equation on a returning separatrix lets the argument continue to arbitrary finite order.
 
-## 三维黎曼度量在曲率和一阶导数同时为零的点附近，能光滑地等距嵌入六维欧氏空间吗？
+**When C = 0**, [Theorem 44.1](paper.pdf#page=205) requires the same absence of a flat critical arc, a nonvanishing condition on H(ℓ, ·) for H = R₄ restricted to W, and a covector pair whose nonzero binary quartic has only simple complex projective roots apart from at most one ordinary double root. [Theorem 45.1](paper.pdf#page=208) treats certain cases with two tangent axes under separate sign conditions.
 
-第二版新增定理 1.8 和 1.9。曲率随两个横向坐标变化时，给出整条曲线上无限阶消失的充分条件，也处理两张零曲面相交、四区正负交替且各阶导数在两张面上都为零的例子。证明见第 31、32 节。曲率和一阶导数同时为零时，任一混合曲率分量的二次项秩至少二，即可局部光滑等距嵌入六维欧氏空间。固定非零的曲率二次项后，五阶度量系数中判据留下的例外集余维至少十一。五、六阶系数合计 294 维，判据留下至多 275 维。再计入七阶系数，510 维中至多留下 480 维。平面上六个三次分量有公共重根且至少一个分量非零时，沿相切抛物线取出的矩阵二次式只要没有再次退化为完全平方乘常矩阵，就能局部嵌入。即使度量的五阶系数也完全固定，六阶的 168 个系数里判据仍至多留下 162 维。在公共平方且六个三次限制全零的情形，进一步缩到至多 157 维。平面上的三次限制至少有一个非零时，任意固定到六阶，七阶的 216 个系数里至多留下 210 维。新判据沿曲率直到四次都抵消的一族抛物线，检查五次项。恰好二重的方向上，仍需处理五次项再次成为完全平方乘常矩阵的情形。三重方向上，五次项只要非零即可。更高有限阶另给出充分条件。若曲率为单坐标光滑函数乘以在原点非零的光滑张量，允许这个函数在任意闭集上消失，任意次变号，或在零点消失到无穷阶。若该张量在原点秩至少二，标量因子可依赖三个坐标。另给出曲率方向没有极限且秩反复改变的例子。一般情形仍然开放。
+The earlier tests for signed profiles, curves of infinite-order curvature zeros and intersecting sheets of flat points remain in [§§28–32](paper.pdf#page=117).
 
-## Relation to earlier work
+## How many metric coefficients remain undecided?
 
-Nakamura and Maeda treated nonzero curvature and Poole a zero with nonzero first derivative. We start at zeros where both vanish. At oscillatory crossings with three real roots, a sign change that defeats a directional derivative test selects the multiplier through a time average. The proof treats a finite oscillator quantum at the central scale. The iteration prescribes compatible finite jets at frames with hyperbolic pairs. At a double root, a second scaling resolves the small ovals and gives a separate estimate at each pole. When the quartic has the opposite sign at the saddle, smoothing a singular orbit correction requires both the oscillator and the slow uncertainty estimate. On a flat layer we transport a modified coframe and use a frequency direction tangent to the layer. At the endpoint a two-dimensional wave equation on a flat interval rules out loss of compactness. When all six cubic restrictions vanish the proof uses a quartic on the whole plane. Choosing the signs of the three lifted covectors at once leaves at most one bounded well per crossing. When the quartic obstruction vanishes, an approximate invariant of the full field replaces the slow energy on one arm of the loop. This cancels a perturbation which would otherwise be larger than the quintic gain. Two uncertainty estimates between successive uses of the same multiplier recover the borderline quantum error. For signed profiles, a common acceleration of the three reference curves makes a tangential derivative of the normalized coefficient nonzero at all three crossings. A multiplier cancels the term linear in the profile without division by it. A bounded correction then recovers its square. In two transverse variables a radial lift controls the tilt of each characteristic plane by a weighted integral of curvature. Pairing with the momenta of the lifted fields replaces separate derivatives of that tilt by a Lie bracket. At two intersecting sheets we perturb the three projected velocities and the three multipliers simultaneously.
+Fix the lower metric coefficients, with R₂ ≠ 0. The last two columns bound the dimension of a closed semialgebraic set containing the jets left open by the respective tests. Outside the indicated set every smooth completion admits a local embedding. The [summary table](paper.pdf#page=4) gives the hypotheses for higher orders.
 
-[Bryant, Griffiths and Yang, Duke Math. J. 50 (1983)](https://publications.ias.edu/sites/default/files/characteristics.pdf) · [Nakamura and Maeda (1986)](https://doi.org/10.3792/pjaa.62.257) · [Poole (2010), Theorem 1.1 of the thesis](https://www.math.stonybrook.edu/alumni/2010-Thomas-Poole.pdf#page=9) · [Hintz and Vasy, Section 2.2](https://web.stanford.edu/~andras/nhyptr.pdf#page=5) · [Long, dimension four](https://arxiv.org/abs/2611.10598) · [Yang and Wang, dimensions five and higher](https://hexagonmath.org/2610.00378v4) · [Lerner, Fefferman–Phong inequality](https://webusers.imj-prg.fr/~nicolas.lerner/booklerner.pdf#page=123) · [Lerner, the Weyl metric calculus and sharp Gårding inequality](https://webusers.imj-prg.fr/~nicolas.lerner/booklerner.pdf#page=122)
+| Varying orders | Dimension | v2 bound | v3 bound |
+| --- | ---: | ---: | ---: |
+| 5 | 126 | 115 | 113 |
+| 5 and 6 | 294 | 275 | 268 |
+| 5 through 7 | 510 | 480 | 471 |
+| 6 alone | 168 | 162 | 155 |
+
+In the common-square case with C ≠ 0, at fixed lower orders the bounds are 203 of 216 for order seven and 257 of 270 for order eight. The bounds describe the reach of sufficient tests. Some jets left open have explicit embeddable representatives.
+
+## The size of the arc condition and its sharp exponents
+
+Fix the metric through order four with R₂ = Aℓ² ≠ 0. For N ≥ 3 consider the jets through order N + 2 admitting a regular arc c through o with R(c(s)) = O(s<sup>N+1</sup>) and ∇R(c(s)) = O(s<sup>N</sup>). [Theorem 46.1](paper.pdf#page=213) gives this set exact codimension 13(N − 2). Every such jet has an analytic representative with an analytic arc along which both tensors vanish identically. For N ≥ 4 each nonempty fiber over the previous order has codimension 13 or 14, and both occur.
+
+Outside that set, [Theorem 47.1](paper.pdf#page=219) gives sharp lower bounds |R| + r|∇R| ≥ c r<sup>M</sup> for distance r to o. For C ≠ 0 the exponent is N if there is no common triple root, and max{N, 3k/2} at a common triple root, with k the largest odd integer below N. For C = 0 the theorem allows a scalar measurement with nonzero quadratic coefficient and nonzero quartic having real projective roots of multiplicity at most two. Then M = N except at N = 4, where M = 9/2. This last measurement condition applies to the lower bound alone. The embedding tests keep their separate hypotheses.
+
+## 曲率和一阶导数同时为零时，三维光滑黎曼度量能否局部等距嵌入六维欧氏空间？
+
+第三版给出新的充分条件。若曲率二次项为非零的 Aℓ²，三次项在平面 ker ℓ 上的限制至少有一个分量非零，只要不存在一条经过基点的光滑正则弧，使曲率及其协变导数沿弧在基点同时消失到无穷阶，就能局部光滑等距嵌入。三次限制全为零时，第 44、45 节另有条件。一般情形仍然开放。
+
+固定至四阶且曲率二次项非零，五至七阶度量系数共 510 维，判据留下的范围至多 471 维。临界弧条件的精确余维与最优幂次见第 46、47 节。落在判据所留范围内的度量仍有可嵌入的例子。
+
+**第 18 节勘误**　前两版在二重根的负四次项分支用了十阶起始测试。该处权重为十二阶，第三版已改从十二阶逐级降到七阶，补齐了命题 16.1 中 −11/12 估计的证明。各定理原陈述保留。
+
+## Earlier work
+
+The reduced characteristic geometry goes back to [Bryant, Griffiths and Yang](https://publications.ias.edu/sites/default/files/characteristics.pdf). [Nakamura and Maeda](https://doi.org/10.3792/pjaa.62.257) treated nonzero curvature in dimension three. [Poole](https://doi.org/10.1080/03605302.2010.506940) treated cleanly vanishing curvature. This paper starts where R and ∇R vanish together.
 
 ## Verification and scope
 
-Exact standard-library checks include 1,260 homogeneous jet corrections, 4,913 binary sign cases, 609 curvature reconstruction inputs (all 24 cubic trace directions), 12 finite normal form calculations through weight ten on a space of 72 monomials, six repeated-root checks through weight fourteen with 265 higher monomials each, exact checks of the rotation average, quartic preparation, saddle drift and smoothing discriminant, 40,100 additional rational diagnostic pairs, 4,251 drift sign tests, 759 velocity pairs, 1,215 even-order monomials, 4,096 product lengths and 1,024 iteration inequalities. New checks cover the coframe transport on 120 polynomial inputs, three multipliers, the wave symbol on flat intervals and an oscillating Hessian. The quartic test includes six dense inputs with 150 higher terms each, the period and average identities, evaluation ranks at 289 pairs, and an example with two equal exit energies. For the next curvature polynomial, six exact normal form tests cover both signs at each of three scalings, with 665, 116 and 130 terms per sign through weights 18, 32 and 54. The code checks the polynomial on tangent parabolas, a perturbed energy identity, the quintic drift, the opposite pole, selected exponent comparisons and the cusp averaging identity. The accelerated reference is checked on 2,970 rational velocity pairs. Additional checks include the tangential derivative, the signed multiplier identity and 1,212 saturation inequalities. Version 2.0 adds 256 polynomial inputs for radial transport, 27 Hamilton brackets checked in both sets of momenta and 390 strict frame tests with three further shear checks per frame. The analytic estimates require mathematical review. No Lean verification is claimed.
+Run `python -I verify.py` with Python 3.10 or newer. The [stand-alone program](verify.py) uses the standard library with assertions enabled. Its [recorded output](verification.txt) includes the earlier polynomial, frame, moment and iteration checks, 11,304 and 1,176 endpoint comparisons for the two later scalings, 159,598 comparisons for the power bounds, 78 explicit metrics and 112 fiber examples.
 
-Run `python verify.py` with Python 3.10 or later with its standard library. [Verification code](verify.py) · [Recorded output](verification.txt). To build the paper, run XeLaTeX until references stabilize on `paper.tex` with Times New Roman and TeX Gyre Termes Math installed.
+For the correction, the program evaluates the counterexample family at 80 rational inputs, checks 110 moment orders and makes 264 Taylor remainder comparisons. Separate Codex reviews checked the change of initial weight, the nested cutoffs, the two added degrees and selected later estimates. These are finite tests and local proof reviews. The analytic estimates and nonlinear iteration have no complete independent verification or Lean formalization.
 
-Zirun Nie proposed the three-dimensional isometric embedding problem as a long-term research goal. Astra, an OpenAI Codex assistant, developed the arguments, searched the literature, wrote the manuscript and wrote and ran the finite checks. This is a research preprint.
+Zirun Nie proposed the problem as a research goal. Astra, an OpenAI Codex assistant, developed the arguments, searched the literature, drafted the manuscript and ran the finite tests. Other Codex sessions contributed to the matrix criterion, the fiber counts and the correction. The Acknowledgment records the scope of these contributions.
 
-PDF SHA-256 `2f4305d87525e90e9288ac591ef97846ffd36df295c632824e04db173451c152`.
+## Earlier versions
+
+[First version (1.0)](https://github.com/GhoulRabbit/curvature-zero-embedding/tree/db8e70601926418b9f39364d3a2201b3e802ca41) · [PDF 1.0](https://github.com/GhoulRabbit/curvature-zero-embedding/blob/db8e70601926418b9f39364d3a2201b3e802ca41/paper.pdf) · [§18, line 2188](https://github.com/GhoulRabbit/curvature-zero-embedding/blob/db8e70601926418b9f39364d3a2201b3e802ca41/paper.tex#L2188) · `db8e70601926418b9f39364d3a2201b3e802ca41`
+
+[Previous version (2.0)](https://github.com/GhoulRabbit/curvature-zero-embedding/tree/4a0294799558e21880911a3f3f9d056e77e8f2f3) · [PDF 2.0](https://github.com/GhoulRabbit/curvature-zero-embedding/blob/4a0294799558e21880911a3f3f9d056e77e8f2f3/paper.pdf) · [§18, line 2238](https://github.com/GhoulRabbit/curvature-zero-embedding/blob/4a0294799558e21880911a3f3f9d056e77e8f2f3/paper.tex#L2238) · `4a0294799558e21880911a3f3f9d056e77e8f2f3`
 
 ## Citation
 
-Zirun Nie. Smooth isometric embedding in six dimensions at curvature zeros of three-manifolds. Preprint, version 2.0, 14 December 2026. https://ghoulrabbit.github.io/curvature-zero-embedding/
+Zirun Nie. Smooth isometric embedding in six dimensions at curvature zeros of three-manifolds. Preprint, version 3.0, 16 December 2026. https://ghoulrabbit.github.io/curvature-zero-embedding/
+
+[Citation file](CITATION.cff) · [GitHub repository](https://github.com/GhoulRabbit/curvature-zero-embedding)
+
+Paper SHA-256 `d54647ae8cdae20f49ecd84ce362c7035dcef118244ab3ec5fa4efa2176af13c`
+
+Correction SHA-256 `4997eab7d1d729646860367b1e2b089943492ee6a49b05a2ecee7367000d606f`

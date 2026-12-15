@@ -5,7 +5,7 @@ title: "Smooth isometric embedding in six dimensions at curvature zeros of three
 authors:
   - family-names: Nie
     given-names: Zirun
-version: "2.0"
-date-released: "2026-12-14"
+version: "3.0"
+date-released: "2026-12-16"
 url: "https://ghoulrabbit.github.io/curvature-zero-embedding/"
 repository-code: "https://github.com/GhoulRabbit/curvature-zero-embedding"

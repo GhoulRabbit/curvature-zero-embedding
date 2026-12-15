@@ -1,3 +1,4 @@
+Sections 1 to 33
 Two transverse variables: 256 radial identities, 27 lifted Hamilton brackets, 390 strict frame tests and three shear tests per frame
 Accelerated reference: 2970 velocity pairs, level derivative, signed virial and 1212 saturation checks
 Tangent parabola normal form 2 2 3 sign -1 665 terms to weight 18
@@ -29,3 +30,42 @@ Even-order multiplier: all 1215 monomial inputs in degrees 4 to 22
 Tilted frequency, row normalization, oscillator and saddle identities
 Block estimates: all 1,024 affine inequalities for A >= 10000
 Maximum exponent excess at 10000: -3371/2
+
+Finite contact and curvature variations
+ok: pole average, cubic transport, singular smoothing, drift and branch velocities
+ok: dimensions, weight recurrence and endpoint inequalities for 4 <= n <= 100
+ok: 120 prescribed independent curvature variations in degrees 3 through 10
+
+Weighted saddles and dimension counts
+ok: general saddle signs, drift, centres, quartic escape
+ok: 11304 endpoint checks for 1 <= nu <= 24, 3 nu < n <= 116
+ok: triple translations, common kernel, dimensions through seven and eight
+
+Returning trajectories and tangent axes
+ok: two resultant identities, outer coefficients, four stopping bounds
+ok: returning separatrix, projected field, restored drift, 1176 scale endpoints
+ok: third-cone multiplier on all 9 basis polynomials, example, jet counts
+ok: 6 quadratic and 9 cubic transverse curvature repairs
+ok: critical arc exponents N=3..200, explicit sharp examples even N=4..64
+
+Sharp exponents and metric examples
+Exact comparisons in the upper bound: 159598
+Analytic metric tests: 78
+Each metric tested in 6 independent curvature entries and 18 weighted first derivatives.
+Sharp path orders verified by exact substitution. No claim of PDE verification.
+
+Fibers of the finite arc condition
+Model checks: 112
+Exact ranks of 18 measurements and 15 selected measurements: 15 orders tested, both ranks 15.
+
+Section 18. Outer weights and descent
+Old bound fails on the explicit equatorial family, 80 exact samples.
+simple [10, 9, 8, 7]
+positive quartic [10, 9, 8, 7]
+negative quartic [12, 11, 10, 9, 8, 7]
+negative fifth [14, 13, 12, 11, 10, 9, 8, 7]
+Moment orders: 110 Taylor remainder comparisons: 264
+PASS. These are finite arithmetic checks.
+
+Arithmetic checks passed. These tests cover explicit formulas, selected
+families and degree comparisons. The analytic arguments are in the paper.

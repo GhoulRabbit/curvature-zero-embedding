@@ -1,0 +1,76 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[hmargin=25mm,vmargin=24mm]{geometry}
+\usepackage{amsmath,amssymb,fontspec,unicode-math}
+\usepackage{microtype,booktabs}
+\usepackage[hidelinks,unicode]{hyperref}
+\setmainfont{Times New Roman}
+\setmathfont{texgyretermes-math.otf}
+\setlength{\parskip}{6bp}
+\setlength{\parindent}{1.15em}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=3500
+\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
+\newcommand{\W}{\mathcal W}
+\newcommand{\X}{\mathcal X}
+\newcommand{\dd}{\mathrm d}
+\hypersetup{pdftitle={Correction to the outer estimate in Section 18},pdfauthor={Zirun Nie}}
+\begin{document}
+\begin{center}
+{\fontsize{17bp}{21bp}\selectfont\bfseries Correction to the outer estimate in Section 18\par}
+\vspace{4pt}
+Supplement to version 3.0 \quad 16 December 2026\par
+{\small Prepared with Astra, an OpenAI Codex assistant\par}
+\end{center}
+\noindent
+This note concerns the proof of Proposition 16.1 in Z. Nie, \emph{Smooth isometric embedding in six dimensions at curvature zeros of three-manifolds}. The same passage occurs in
+\href{https://github.com/GhoulRabbit/curvature-zero-embedding/blob/db8e70601926418b9f39364d3a2201b3e802ca41/paper.tex\#L2188}{version 1.0} and
+\href{https://github.com/GhoulRabbit/curvature-zero-embedding/blob/4a0294799558e21880911a3f3f9d056e77e8f2f3/paper.tex\#L2238}{version 2.0}. Equation numbers below refer to version 2.0.
+
+\section*{Where the normalization changes}
+For a double root with $g<0$, the measure in (118) uses $\W_b=r^6\eta^2$. In the outer region $\eta\asymp r^3$, so $\W_b$ has degree twelve. The proof following (121) starts with $A_{10}$ and invokes a positive lower bound for $\W_b/r^{10}$. In this case the quotient tends to zero.
+
+For example, let $x\downarrow0$ and take $w=z=0$, $v=x^3$ and $h=x^7$. Then
+\[
+ r^{12}=x^{12}(1+x^2),\qquad
+ \eta^2=x^6(1+x),\qquad
+ \frac{\W_b}{r^{10}}=x^2\frac{1+x}{(1+x^2)^{1/3}}.
+\]
+Here $\delta\to0$ and $e_*=x^6>\sqrt\gamma\,h$ for small $x$. The cutoff factor in (81) is one and $|A_{10}|\asymp x^9$. Hence $rA_{10}/\W_b$ is unbounded even on the allowed side of (119).
+
+\section*{The correct initial test}
+Let $b_*=\W_b/r^{j_*}$. On closed outer regions one has
+\begin{center}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Case & $j_*$ & $b_*$\\
+\midrule
+Simple roots & $10$ & $1$\\
+Double root, $g>0$ & $10$ & $\omega^2(\omega^2+\vartheta(\widehat z))$\\
+Double root, $g<0$ & $12$ & $\omega^2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the two double-root cases $\omega=\eta/r^3$ is bounded away from zero on these sets. Thus $b_*$ and its reciprocal are smooth and bounded there.
+
+\newpage
+Use the nested functions of (81), starting with $A_{j_*}$. The function
+\[
+               \psi_*=(A_{j_*}/r^{j_*-1})/b_*
+\]
+extends by zero near the poles. Indeed its support is in the outer region, where the angular variables $w/r^2$, $v/r^3$, $h/r^6$ are $\omega W$, $\omega V$, $\omega^2H'$ in the double-root chart. With $A_{j_*}=(\W_b/r)\psi_*$, identity (120) gives
+\[
+           \int_\Sigma \W_b^{-1} X A_{j_*}\,\dd\mu=0 .
+\]
+The integrand is nonnegative and strictly positive near $\delta=0$. On this neighborhood the measure vanishes. Apply (118) to $\chi^2/b_*$ for an inner cutoff $\chi$ to obtain $\|(r^{j_*/2}\chi)^wY\|^2=o(1)$. The composition error gains a power of $r$ over the bounded initial degree. Apply the moment lemma at this degree.
+
+\section*{Descent and the two signs}
+For $7\le j<j_*$, take $A_j$ of degree $j-1$, supported strictly inside the preceding region of improvement. In the outer region the leading contraction has order
+\[
+                 (\eta^2/h)(hr/\eta^2)r^{j-1}=r^j .
+\]
+Every extra slow contraction and the principal symbol remainder gain at least one power of $r$. A longitudinal contraction in place of the first, or multiplication by $b_D$, costs $O(r^{j+3})$. Thus the preceding degree $j+1$ controls the errors. The forcing tends to zero by (113), and $\big((XA_j)^wY,Y\big)=o(1)$. For a cutoff $\chi$ inside the strict region, apply the localized sharp Gårding bound before (120) to $XA_j-c r^j\chi^2\ge0$. This gives $\|(r^{j/2}\chi)^wY\|^2=o(1)$. Repeat the moment estimate before the next step. The negative quartic therefore uses $12,11,10,9,8,7$. The modified radius with $\widetilde h=\epsilon_0h$ works identically since $Xh=0$.
+
+For $g<0$ the original measure uses $\X_b\psi=\W_b^{-1}X((\W_b/r)\psi)$. The final averaging in Section 18 applies to simple roots and to $g>0$. In Section 19 the negative side for $g<0$ uses a new measure with weight $\W$, as in the proof of (124). The degree-seven bounds justify the differentiated sign cutoffs. This correction preserves the exponent $-11/12$ and all theorem statements.
+\end{document}
