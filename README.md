@@ -2,7 +2,7 @@
 
 Zirun Nie · Qiuzhen College, Tsinghua University · 16 December 2026 · Version 3.1
 
-[Paper (PDF, 225 pages)](paper.pdf) · [Correction to §18 (PDF, 2 pages)](correction.pdf) · [Paper source](paper.tex) · [Correction source](correction.tex) · [Paper page](https://ghoulrabbit.github.io/curvature-zero-embedding/)
+[Paper (PDF, 229 pages)](paper.pdf) · [Correction to §18 (PDF, 2 pages)](correction.pdf) · [Paper source](paper.tex) · [Correction source](correction.tex) · [Paper page](https://ghoulrabbit.github.io/curvature-zero-embedding/)
 
 Can a smooth three-dimensional metric be locally isometrically embedded in Euclidean six-space at a point where curvature and its first covariant derivative both vanish? This preprint gives sufficient conditions for the smooth Schläfli problem in dimension three. The general case remains open.
 
@@ -10,17 +10,17 @@ Can a smooth three-dimensional metric be locally isometrically embedded in Eucli
 
 At a double root with negative quartic coefficient (g < 0), the outer weight W<sub>b</sub> = r⁶η² has order twelve. The quotient W<sub>b</sub>/r¹⁰ tends to zero, so the earlier argument after (121) used an inadmissible initial test. The corrected proof starts with A₁₂ and descends through degrees 11, 10, 9, 8 and 7. Simple roots and the positive quartic case still start at degree ten.
 
-This repairs the proof of the −11/12 estimate in Proposition 16.1, used in §19 and in the mixed estimate of Proposition 25.1. The statements of the earlier theorems are unchanged. The [correction](correction.pdf) gives a family exposing the failure and the full descent. See also [§18.6](paper.pdf#page=80) and [§19](paper.pdf#page=83) in version 3.1.
+This repairs the proof of the −11/12 estimate in Proposition 16.1, used in §19 and in the mixed estimate of Proposition 25.1. The statements of the earlier theorems are unchanged. The [correction](correction.pdf) gives a family exposing the failure and the full descent. See also [§18.6](paper.pdf#page=82) and [§19](paper.pdf#page=85) in version 3.1.
 
 ## A test for arbitrarily high finite contact
 
 Write R<sub>j</sub> for the degree-j part of curvature in normal coordinates at the point o, where R(o) = ∇R(o) = 0. A mixed component of R₂ of rank at least two already suffices. Otherwise a nonzero R₂ has the form Aℓ². Put W = ker ℓ and let C be the restriction of R₃ to W.
 
-**When C ≠ 0**, [Theorem 41.1](paper.pdf#page=189) gives a smooth local embedding if there is no smooth regular arc through o along which both R and ∇R vanish to infinite order at o. A square can persist through many successive curvature terms. Following its center and solving a transport equation on a returning separatrix lets the argument continue to arbitrary finite order.
+**When C ≠ 0**, [Theorem 41.1](paper.pdf#page=192) gives a smooth local embedding if there is no smooth regular arc through o along which both R and ∇R vanish to infinite order at o. A square can persist through many successive curvature terms. Following its center and solving a transport equation on a returning separatrix lets the argument continue to arbitrary finite order.
 
-**When C = 0**, [Theorem 44.1](paper.pdf#page=205) requires the same absence of a flat critical arc, a nonvanishing condition on H(ℓ, ·) for H = R₄ restricted to W, and a covector pair whose nonzero binary quartic has only simple complex projective roots apart from at most one ordinary double root. [Theorem 45.1](paper.pdf#page=208) treats certain cases with two tangent axes under separate sign conditions.
+**When C = 0**, [Theorem 44.1](paper.pdf#page=208) requires the same absence of a flat critical arc, a nonvanishing condition on H(ℓ, ·) for H = R₄ restricted to W, and a covector pair whose nonzero binary quartic has only simple complex projective roots apart from at most one ordinary double root. [Theorem 45.1](paper.pdf#page=211) treats certain cases with two tangent axes under separate sign conditions.
 
-The earlier tests for signed profiles, curves of infinite-order curvature zeros and intersecting sheets of flat points remain in [§§28–32](paper.pdf#page=117).
+The earlier tests for signed profiles, curves of infinite-order curvature zeros and intersecting sheets of flat points remain in [§§28–32](paper.pdf#page=119).
 
 ## How many metric coefficients remain undecided?
 
@@ -37,9 +37,9 @@ In the common-square case with C ≠ 0, at fixed lower orders the bounds are 203
 
 ## The size of the arc condition and its sharp exponents
 
-Fix the metric through order four with R₂ = Aℓ² ≠ 0. For N ≥ 3 consider the jets through order N + 2 admitting a regular arc c through o with R(c(s)) = O(s<sup>N+1</sup>) and ∇R(c(s)) = O(s<sup>N</sup>). [Theorem 46.1](paper.pdf#page=213) gives this set exact codimension 13(N − 2). Every such jet has an analytic representative with an analytic arc along which both tensors vanish identically. For N ≥ 4 each nonempty fiber over the previous order has codimension 13 or 14, and both occur.
+Fix the metric through order four with R₂ = Aℓ² ≠ 0. For N ≥ 3 consider the jets through order N + 2 admitting a regular arc c through o with R(c(s)) = O(s<sup>N+1</sup>) and ∇R(c(s)) = O(s<sup>N</sup>). [Theorem 46.1](paper.pdf#page=217) gives this set exact codimension 13(N − 2). Every such jet has an analytic representative with an analytic arc along which both tensors vanish identically. For N ≥ 4 each nonempty fiber over the previous order has codimension 13 or 14, and both occur.
 
-Outside that set, [Theorem 47.1](paper.pdf#page=219) gives sharp lower bounds |R| + r|∇R| ≥ c r<sup>M</sup> for distance r to o. For C ≠ 0 the exponent is N if there is no common triple root, and max{N, 3k/2} at a common triple root, with k the largest odd integer below N. For C = 0 the theorem allows a scalar measurement with nonzero quadratic coefficient and nonzero quartic having real projective roots of multiplicity at most two. Then M = N except at N = 4, where M = 9/2. This last measurement condition applies to the lower bound alone. The embedding tests keep their separate hypotheses.
+Outside that set, [Theorem 47.1](paper.pdf#page=223) gives sharp lower bounds |R| + r|∇R| ≥ c r<sup>M</sup> for distance r to o. For C ≠ 0 the exponent is N if there is no common triple root, and max{N, 3k/2} at a common triple root, with k the largest odd integer below N. For C = 0 the theorem allows a scalar measurement with nonzero quadratic coefficient and nonzero quartic having real projective roots of multiplicity at most two. Then M = N except at N = 4, where M = 9/2. This last measurement condition applies to the lower bound alone. The embedding tests keep their separate hypotheses.
 
 ## 曲率和一阶导数同时为零时，三维光滑黎曼度量能否局部等距嵌入六维欧氏空间？
 
@@ -77,6 +77,6 @@ Zirun Nie. Smooth isometric embedding in six dimensions at curvature zeros of th
 
 [Citation file](CITATION.cff) · [GitHub repository](https://github.com/GhoulRabbit/curvature-zero-embedding)
 
-Paper SHA-256 `d54647ae8cdae20f49ecd84ce362c7035dcef118244ab3ec5fa4efa2176af13c`
+Paper SHA-256 `14950870b393946cf99182d9302e0946ed575e487e18adf111f1b2f73a2f6ac4`
 
 Correction SHA-256 `4997eab7d1d729646860367b1e2b089943492ee6a49b05a2ecee7367000d606f`
