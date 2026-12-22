@@ -77,6 +77,6 @@ Zirun Nie. Smooth isometric embedding in six dimensions at curvature zeros of th
 
 [Citation file](CITATION.cff) · [GitHub repository](https://github.com/GhoulRabbit/curvature-zero-embedding)
 
-Paper SHA-256 `14950870b393946cf99182d9302e0946ed575e487e18adf111f1b2f73a2f6ac4`
+Paper SHA-256 `ded39c6fdf180c154a9e46f061b935513a9864c67639a277e050881e3b3afa0a`
 
 Correction SHA-256 `4997eab7d1d729646860367b1e2b089943492ee6a49b05a2ecee7367000d606f`

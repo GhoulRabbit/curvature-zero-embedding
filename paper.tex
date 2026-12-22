@@ -48,7 +48,7 @@
 \noindent\textbf{Abstract.}
 We give sufficient conditions for a smooth local isometric embedding of a three-manifold in Euclidean six-space at a point where $R=\nabla R=0$. One mixed quadratic curvature component of rank at least two suffices. When the quadratic term is $A\ell^2$ and the cubic restricts nontrivially to $\ker\ell$, it suffices that no regular curve carry both curvature and its first derivative to infinite order at the point. A transport equation on a returning separatrix allows arbitrarily high finite contact. We give sharp power bounds for detecting the curve condition. For every nonzero quadratic curvature term, the jets left by our tests have codimension at least thirty-nine in metric orders five through seven. At infinite order we allow arbitrary signed profiles in one coordinate and give further tests in two transverse variables, including intersecting sheets of flat points.
 
-\section{Which curvature zeros allow a local embedding?}
+\section{Local isometric embeddings at curvature zeros}
 
 Let $V=T_oM$ and take the curvature sign for which the Gauss equation gives
 \[
@@ -117,7 +117,7 @@ Suppose \eqref{eq:van} holds and $\cR_2\ne0$. With the metric jet through order 
 
 The two bounds answer different questions. The first concerns a space of $126+168+216=510$ coefficients. The second allows every earlier coefficient to be chosen adversely, including all six equations on $H$ that defeat the fourth-order curvature test.
 
-\subsection{What happens after a repeated square?}
+\subsection{Higher-order curvature terms at a repeated square}
 The bounds so far follow from tests on a few low-order terms. A square can remain complete to arbitrarily high order. The later sections track the centers of those squares. When the cubic restriction $C=\cR_3|_W$ is nonzero, Theorem~\ref{th:allcubic} gives an embedding unless there is a smooth regular arc through $o$ on which $R$ and $\nabla R$ both vanish to infinite order at $o$. Equivalently, it suffices that
 \[
                   |R(x)|+r|\nabla R(x)|\ge c r^M
@@ -238,7 +238,7 @@ The main issue in trying a two-variable multiplier is the choice of frequency di
 
 Bryant, Griffiths and Yang \cite{bgy} developed the characteristic geometry of the reduced isometric embedding system. At nonzero curvature, Nakamura and Maeda \cite{nm} obtained a three-dimensional smooth local embedding by choosing regular characteristics. At a curvature zero with $\nabla R(o)\ne0$, Poole \cite{poole,thesis} used the derivative in the base variables to restore real principal type. Recent work of Long \cite{long} in dimension four and Yang and Wang \cite{yw} in dimensions at least five gives optimal smooth local embeddings even at flat points. Their higher-dimensional setting allows different choices of the second fundamental form. In dimension two a recent preprint \cite{oa} constructs a smooth metric flat to all orders with no smooth local immersion in three-space. The scalar Darboux equation used there comes from codimension one. Our three-dimensional system has three normal directions and a cubic characteristic polynomial. For the three-dimensional data used here, the reduced determinant at the base point is a product of three real linear forms. At its three projective double points both the frequency and base derivatives vanish under \eqref{eq:van}.
 
-\subsection{Why one hyperbolic pair suffices}
+\subsection{Sufficiency of a single hyperbolic pair}
 
 Consider the symbol near one axis. Write $\zeta$ for the large longitudinal momentum, $\nu=(\xi_1,\xi_2)/\zeta$, and $y_1,y_2,z$ for the base variables. A model case is
 \[
@@ -382,7 +382,7 @@ and $v_1,v_2$ independent modulo $\ell$. This is possible by varying one vector 
 Thus $A$ must be negative definite on the quotient by $\ell$. Conversely, in that case take three vectors in the quotient of equal length for $-A$, at mutual angles $120^\circ$. They sum to zero. Lift them to $n_i$ summing to $\ell$. These lifts are independent and have all the required pairings. This proves the proposition.
 \end{proof}
 
-\section{What the cubic term must do on a plane}\label{sec:cubic}
+\section{Restrictions of the cubic term to a plane}\label{sec:cubic}
 
 Suppose $\cR_2(x)=\ell(x)^2 A\ne0$ in the covector notation of Section~\ref{sec:frame}. By \eqref{eq:bianchi} the form $A$ descends to $V^*/\R\ell$. Put $W=\ker\ell$. Define the binary cubics
 \[
@@ -423,7 +423,7 @@ If $C\ne0$, fix $m_0$ with $C(\cdot,m_0)\ne0$. For the open dense set of $n$ wit
 
 The space of six binary cubics has dimension $24$. With a common squared factor fixed there are twelve free coefficients, and the projective factor contributes one further parameter. The parameter is unique away from the zero tuple. Thus the exceptional cone is semialgebraic of dimension thirteen, by the dimension theorem for semialgebraic maps, and is closed by compactness of the projective line. The realization below transfers this dimension count to the metric coefficients.
 
-\subsection{Why both types of cubic matter}
+\subsection{Contributions of the two cubic types}
 
 A binary cubic with a nonreal pair is a real linear form times a definite quadratic. After a linear change and scaling it becomes $x(x^2+y^2)$, with positive definite $x$ derivative. Conversely a positive definite directional derivative forces a unique real root, simple, by restriction to a transverse affine line parallel to that direction. Section~\ref{sec:para} uses this derivative. Sections~\ref{sec:oval}--\ref{sec:ovalend} treat three real roots.
 
@@ -481,7 +481,7 @@ If it vanishes identically, $A(n,n')$ divides $S(n,n')^2$ in the polynomial ring
 For the dimension count we need the precise freedom in $S$. At fixed restriction $C$, its three entries on the quotient may be varied arbitrarily. Use the divergence construction of Section~\ref{sec:cubic}, taking $x_3$ along the normal to $W$ and $x_2$ along the repeated line. Add $x_3 x_2^2$ times an arbitrary constant symmetric matrix to the upper two by two block, and integrate the divergence equations with unchanged initial values. By \eqref{eq:realize} these are variations of the fifth-order metric coefficients. At fixed lower jet the linear part of this change in normal coordinates is the one just computed, since the induced change of the coordinate map starts in degree six. The same construction with $m=4$ gives all six entries of $H$, by prescribing the restrictions on a plane containing $x_*$. The map from sixth-order metric coefficients to $H$ at fixed lower jet is affine with this surjective linear part. A change of these coefficients first changes the normal coordinate map in degree seven.
 
 The nonzero tuples with a common square have codimension eleven and determine the repeated line uniquely. Within each such fiber, requiring $S\in\R A$ costs two further dimensions. For each admissible $S=aA$ the condition $H=(a^2/4)A$ costs six more. Thus the total codimension is at least nineteen. The zero tuple with arbitrary sixth-order data costs twenty-four dimensions. The union of this zero locus with the exceptional set just counted is closed and semialgebraic. Indeed we may quantify over the compact real projective line in $W$ and require the cubics and their first derivatives to vanish at the chosen line and all coefficients of \eqref{eq:bilindisc} to vanish. These are homogeneous conditions in the representative $x_*$. The geometry needed for Theorem~\ref{th:four} follows.
-\subsection{When all six cubics vanish}\label{sec:planeframe}
+\subsection{Simultaneous vanishing of the six cubics}\label{sec:planeframe}
 
 Suppose $C=0$ in the notation of Section~\ref{sec:cubic}. On the whole plane $W$ define
 \[
@@ -1101,7 +1101,7 @@ We write $V=M\varphi$, $W_0=MP\varphi$. Our first goal, including for $d+3$ in p
 \end{equation}
 For a zero of high order the positive expression in the energy estimate may control $|x|^{2k}$ and no lower power of $|x|$. A multiplier vanishing just to first order then costs too much if we pair in $L^2$. We allow one derivative on the forcing so that we can pair it directly with an $H^{-1}$ function. This requires keeping one additional term of the operator symbol.
 
-\subsection{Keeping the real term of order minus one}
+\subsection{The real term of order minus one}
 
 Let $\mu(\xi)$ be the symbol of $M$. Then
 \begin{equation}\label{eq:largeconj}
@@ -1285,7 +1285,7 @@ Only large frequencies on the cone are used. The scalar imaginary coefficient is
 \end{align}
 The constant in $O(\rho^2)$ is independent of $d_0,S_0,N$. Also $D\ge c d_0$ and $|H_p D|/D\le C\rho$ with the same independence. Indeed $H_p\zeta/\zeta=-\partial_z q=O(\rho)$, $H_p\omega/\omega=-(\zeta/\omega)\partial_v q=O(\rho^2)$, and the positive parenthesis has logarithmic derivative in $|\omega|$ bounded by two.
 
-\subsection{Recovering all five variables}
+\subsection{Reconstruction of the five variables}
 
 Put $G_0=-w\nu_w$. By \eqref{eq:project},
 \[
@@ -1458,7 +1458,7 @@ In these coordinates $\zeta E=\sg(\zeta)(U^2+\gamma T^2)$ acts by rotation on $T
 
 Starting at weight seven and ending at ten, split off the mean in the rotation from the term at the current weight $j$. On the complement the rotation derivative is invertible on polynomials: in $u\pm\ii\sqrt\gamma t$ it multiplies each monomial by a nonzero imaginary multiple of the difference of the two powers. Use the Hamiltonian of weight $j$ obtained by this inversion, with the sign canceling the oscillatory part, to transform $p$ by its Lie series through weight ten. All brackets with higher terms raise their weights. The slow weight-six term $-\zeta e$ has no oscillator contraction in these coordinates, so its bracket with the generator has weight at least $j+1$. These weight rules also follow by expanding back in $z$, since the change in weight is at least four. Thus in the coordinates with $Z$ fixed the terms through weight ten are rotation invariant. In particular, the contribution $-tu F_z/2$ from $F(w,Z-tu/2)$ must be included at weight ten. We obtain a polynomial normal form through weight ten commuting with $\zeta E$. Transform $\zeta E$ back by the inverse series and truncate after weight ten, writing the result as $\zeta J$. It satisfies $H_p(\zeta J)=\zeta O_{11}$. This proves \eqref{eq:slow}. The construction uses only finitely many Taylor coefficients. No change of quantization is made. For Proposition~\ref{prop:oval} we will use \eqref{eq:slow} directly. The proof of the proposition is given in Section~\ref{sec:ovalend}, together with a variant needed for \eqref{eq:fourtest}.
 
-\subsection{Finding the coefficient from the ovals}
+\subsection{Determination of the coefficient from the ovals}
 
 Fix $z=\sigma\in\{-1,1\}$. The field $X$ preserves $e=v^2-F$ on the $(w,v)$ plane. We need the compact trajectories at $e\ge0$. The value at the center $w=-b,v=0$ is negative. Write $e_s=2L(b^3-c\sigma)>0$ for the value at the saddle $w=b,v=0$. There is one oval for $0\le e<e_s$ and a loop through the saddle at $e_s$. Denote time averages on the oval by a bar. Put
 \[
@@ -1616,7 +1616,7 @@ Indeed, expressing old momenta by the new ones subtracts $d_t z^2,d_w z^2$ in th
 \end{align}
 Here $F_*$ denotes a scalar potential locally. We use the point transformation also in the operator, with the unitary half-density factor. To see the precision needed here, in the Weyl kernel transform the two endpoints about their midpoint. The transformed midpoint differs from the image of the midpoint by a term quadratic in the separation. The transformed difference has a linear term followed by cubic terms. Changing dual variables by the inverse transpose of the averaged Jacobian on the segment cancels the Jacobians of the half-densities at the diagonal. All remaining amplitudes are even in the separation through the required expansion. Taylor expansion and integration by parts therefore give the pulled-back symbols through subprincipal order and a real correction to the principal part at order $-1$. The errors of order $-2$ are controlled as in \eqref{eq:largeconj}. All these coordinate changes are fixed on a given cone.
 
-\subsection{The smaller imaginary terms}
+\subsection{Lower-order imaginary terms}
 
 Use the ratio from Section~\ref{sec:oval}, with the longitudinal momentum $\zeta$ now taken in the final coordinates and $\zeta_{\rm old}$ still dual to $x_i$ in the initial chart. It is an elliptic order-zero symbol on the patch, since both momenta are comparable in absolute value to $|\xi|$. It may depend on position. Products and symbolic inversion give the same conjugation rule and the same reality of the order $-1$ term.
 
@@ -1902,7 +1902,7 @@ on that compact subset. Use the real test $f_\pm+(\mathcal W/r)\psi$, with $\kap
 
 Near the equator $\eta\asymp r^3$. Use the construction \eqref{eq:out} for the present cubic, with $e=v^2-F$ there. It applies since $F_w=3Lw^2+2kzw\ge c w^2-Cz^2$. Choose the nested regions there before taking $c_0$ small. Cut off the two sign tests to zero between $|\widehat z|=2c_0$ and $c_0$, within the strict region of $X A_7$. The error is $O(r^7)$. Add the four successive multiples of the $A_j$ as in \eqref{eq:escapeoval}. Their errors are supported away from the poles and $\mathcal W\asymp r^{10}$ on that region. This gives \eqref{eq:quartesc}. The construction extends to an ambient function by cutting off where $E/\eta^2$ is large. All bounds are uniform for the indicated jets and a bounded set of the higher derivatives used in the calculation.
 
-\section{Passing the saddle when the quartic has the opposite sign}\label{sec:bridge}
+\section{Saddle passage for the opposite quartic sign}\label{sec:bridge}
 
 Suppose $g=-C<0$ and $z>0$. At $w=v=0$ the characteristic energy of the rapid oscillator is now $Cz^4$ to leading order. The derivative of $Z^3$ is negative there and positive on the outer loop. Both motions have to be controlled on a single patch.
 
@@ -2150,7 +2150,7 @@ Indeed $\mathcal W_0^{1/2}\gtrsim h^{\alpha_*}$. For a double root with $g>0$ we
 \]
 Here and below use a comparable global extension of each positive weight, equal to it on the working patch. Symbols in $S(\mathcal W_0^{1/2},g_1)$ applied to $Y$ are bounded in $L^2$. Low frequencies are negligible by \eqref{eq:normr}. We may restrict calculations to a slightly larger patch than $\Psi$ and ignore errors tending to zero by separation. If an operator of positive order is applied in an intermediate calculation, the localized test may first be replaced by $\Psi Y$ at the indicated cost.
 
-\subsection{No mass away from the crossing}
+\subsection{Vanishing of mass outside the crossing}
 
 For any ordinary cutoff supported off the crossing we claim $\|\Psi_1Y\|\to0$. On this punctured set $Y$ is locally bounded in $L^2$ wherever $s>0$ by the weight. Where $s=0$ away from the crossing, $p$ is elliptic and the assertion follows by its parametrix and \eqref{eq:normr}. Take a subsequence with coefficients convergent in all the fixed lower norms needed here. We detail the argument near $s>0$ to ensure that the patch in the propositions is independent of $S_0$.
 
@@ -2476,7 +2476,7 @@ Write $Z=z+tu/2$. The normal form of \eqref{eq:slow} now gives a real polynomial
 \end{equation}
 The three bracket losses are $4,3,1$ for the oscillator, the slow pair and the longitudinal pair. Carry the elimination in $(t,u,w,v,Z)$ through weights five, six and seven, including $-tu F_z/2$ at weight seven. The leading slow term has no oscillator contraction and the weight-four oscillator generates precisely the rotation at fixed $Z$. Hence $H_p(\zeta J)=\zeta O_8$ as asserted after division. This argument needs only bounded Taylor coefficients through fixed order.
 
-\subsection{The possible well and its two exits}
+\subsection{The potential well and its two exits}
 
 Put $X=-2v\partial_w-F_w\partial_v$ and fix $z=\sigma=\pm1$. We study invariant probability measures with compact support in $e\ge0$. The potential $-F(w,\sigma)$ tends to $-\infty$ at both ends. Its critical values are nonzero by the real-root condition. Besides the equilibria there can be only one family of periodic ovals, between a nondegenerate minimum and two maxima. Its range is $e_m<e<e_s$ with $e_s$ the lower of the two maxima. At the endpoints one takes equilibrium measures, including both saddles if the maxima agree. A multiple critical point outside this description contributes just an equilibrium among recurrent points. These assertions follow from the intervals on which $e+F\ge0$ and the fact that $F_w$ is cubic.
 
@@ -2662,7 +2662,7 @@ It has positive minimum on the allowed compact set. The full expression adds
 $D(\epsilon_*-9G)^2+2 b_4\tau^2(\epsilon_*-9G)$. The same strict positivity holds for large $d_0$, uniformly in $S_0$. As in Lemma~\ref{lem:pole}, restriction to each pole is justified using cutoffs in $\omega$ and its bounded logarithmic derivative.
 
 It follows by separation on the compact normalized sets, just as after \eqref{eq:bigd}, that on the indicated sides there is a real escape function with derivative at least $c\mathcal W$ on the punctured characteristic set at $h=0$. Indeed in the normalized slow units the difference of the transverse field from $X$ is $O(r^3)$ by \eqref{eq:q5}, and the longitudinal derivative costs $O(\beta)$. Thus the correction $(\mathcal W/r)\psi$ has the required precision. For $g>0$ the same four equatorial cutoffs as for \eqref{eq:quartesc} join the two signs. We discuss the remaining sign next.
-\section{Following the perturbed energy around the loop}\label{sec:parloop}
+\section{Transport of the perturbed energy along the loop}\label{sec:parloop}
 
 Take $g=-C<0$ and $\widehat z\ge c_0>0$. Use $U_*=Cz^5+c_6 z^6$, $P_0=kw^2$, and set
 \[
@@ -2839,7 +2839,7 @@ Terms with differentiated $\chi$ cost $O(r\eta^2)$ on its transitions as in \eqr
 Insert \eqref{eq:drift5}. In \eqref{eq:lsquares} and the other squares at size $r^4\eta^2$ the first contraction cancels, so their conversion to norms costs $O(\mathcal E_q)$. The explicit gain at size $r^8\eta^2$ permits sharp G\aa rding with vanishing errors. For the first error in \eqref{eq:fourerr} one can factor on the two sides by $\chi\psi r^2\eta l_i$, with a slow operator of size $O(r^2)$ between them. Average each product with its adjoint to cancel the first contraction. The symbolic error is $O(p_1^2 r^6\eta^2)=O(r^2\mathcal E_q)$. Thus the norm terms can be absorbed on a small patch, or by restricting to small $r$ after the punctured estimate. For the second error take one such factor and one of size $O(r^5\eta)$, counting rapid letters. The latter has vanishing norm by \eqref{eq:moment} since $r^4\eta\le\mathcal W_0^{1/2}$. A symmetric product again costs at most $O(p_1^2 r^7\eta^2)$, since one factor is slow. Terms containing more than four letters may first be put in the last class of \eqref{eq:fourerr} by Taylor expansion: the ordinary coefficients differentiated in rapid variables are bounded, and in the scaled count each additional letter past a leading monomial gains its usual weight. More explicitly, in the second class the only rapid coefficients at orders through $r^8\eta^2$ arise from $R_v,R_w,R_z$, $\Delta$, $H_p z$ and the remainder of $B$. Their Taylor terms of order five or more cost at least $\eta^5$, before the slow factors. In $Y_0$ the largest loss on these terms is $\eta^{-1}$, followed by the factor $O(r^3\eta^2)$ in the derivative of $P_b$ or the product with $D_b$. This gives the stated reduction.
 
 For the third class one may split according to $\sigma_0$ as in the real argument. On $\sigma_0$ small the pairing is small relative to the explicit gain, up to a vanishing error. In detail the terms requiring this class in the proof of Lemma~\ref{lem:gain5} all arise from the slow part of $H_p A$ or the $A_w(H+U_*)$ term in $Y_0$, and are slow. Terms from the other parts carry an additional power of $r$. On the support away from the small equilibrium with $\sigma_0$ bounded below, $|l|$ is bounded below at small $r$, so the term costs $O(r^4)$ times the larger squares and an $o(1)$ error. The last class has vanishing pairings. This proves the $O(1)$ claims in \eqref{eq:gains5}, and proves $o(1)$ there if the errors in \eqref{eq:ward5} and in the conversion of squares tend to zero.
-\subsection{Showing that the borderline error vanishes}
+\subsection{Vanishing of the borderline error}
 
 The bounds just proved give the following further bounded norms. The cutoffs $\psi$ are supported in the indicated regions. All symbols in this paragraph include $\chi$.
 \begin{alignat*}{2}
@@ -3097,7 +3097,7 @@ Since $d\ge1$, this yields $\nn U_{a+1}\le C_S N^{a+d+2}\epsilon$. In the mixed 
 by the same product estimate. This gives $\nn U_{a+1}\le C_S N^{a+d+l+3}\epsilon$. In all cases recover $Y$ from \eqref{eq:normal} and the tangential pairings. The pairing matrix is uniformly invertible, and a derivative of order $r$ on a coefficient of its inverse costs at most $C_r N^r$. Apply the product rule again and take real parts to get \eqref{eq:solve}.
 \end{proof}
 
-\section{Choosing the initial jet by the tail of the iteration}\label{sec:fiber}
+\section{Determination of the initial jet from the iteration tail}\label{sec:fiber}
 
 Fix an integer $r\ge2$. Call an immersion jet $J$ of order $r$ \emph{compatible} if it extends to an $(r+1)$-jet whose metric agrees with $g$ through order $r$. This is a finite linear test for the missing homogeneous term. At $r=2$ it imposes the metric and its first derivatives together with the Gauss equation.
 
@@ -3135,7 +3135,7 @@ In the corresponding oblique normal coordinates the formal construction in Secti
 
 In particular the new $F_*(0)$ retains the exact jet $J$ chosen above. Take this map as the central reference for the linear estimates. In the hyperbolic cases \eqref{eq:bracket} and the quadratic term of $c_i$ follow from Gauss and Codazzi as before. In the constrained cases \eqref{eq:structure} and \eqref{eq:third} when applicable depend only on the chosen jet. Reduce $\mathcal B$ so that the whole family lies well inside the $C^K$ neighborhood of this reference, and increase $K$ to exceed $12(r+3)$ if necessary.
 
-\subsection{Why the free coordinates must be controlled}
+\subsection{Control of the free jet coordinates}
 
 If the metric error at some step is tiny, \eqref{eq:free} still allows a large error in $\tau$. Resetting the actual immersion jet at that step might introduce a much larger metric error. Instead consider the whole parameter ball. Near $\tau=0$ we solve at a nearby map with the correct jet, adding the correction to the running map. Farther out we may switch off all corrections. We choose one parameter at the end by requiring the \emph{limiting} free coordinates to vanish. Each earlier value of $\tau$ at this parameter is then bounded by the entire subsequent displacement. This keeps the parameter in the region of full corrections at every step.
 
@@ -3646,7 +3646,7 @@ On the frequency support take $w=D_z^{-1}X_i$, meaning the multiplier $1/\zeta$ 
 \end{equation}
 The last two components of $X$ tend to zero in $H^{-1}$ by \eqref{eq:uvbound} and bounded frequency convergence. The last assertion follows by commuting the order $-1$ inverse through $\Omega$, with an error of order $-2$, and using that $\Omega X_i$ is bounded in $L^2$ and tends weakly to zero with spatial localization. We may now cut $w,X_j,X_k$ off to a fixed compact subbox of the chart, changing the estimates by vanishing errors. Use a cutoff equal to one near the supports of the original tests, leaving room on all sides, in particular near both ends in $s$. The frequency cutoffs used above have kernels with the stated separated bounds also after division by $\zeta$.
 
-\subsection{What a defect must satisfy on a flat interval}
+\subsection{Constraints on the defect along a flat interval}
 
 Consider any open interval $I$ in the $t$ box on which $\Omega=0$. All $\bar c$ and their derivatives vanish there. The $ii$ entry of $\widehat P'$ is identically zero, and all off-diagonal entries in row or column $i$ differentiate only in $t,s$, by \eqref{eq:layerfields}. Write $L_{ab}$ for these off-diagonal entries. Their principal parts are
 \[
@@ -4028,7 +4028,7 @@ Here $a=0$, $m=x_1$, $x_*=(0,1,0)$, so the polynomial in \eqref{eq:parabola5} is
 
 For an example of the two cusp scalings take instead $\cR_3|_W=x_1^3 A$. With the same choice of the upper block off $W$ we again have $S=0$. Set $\cR_4|_W=x_1 x_2^3 A$ to get $U=A$ and the first scaling. Set $\cR_4|_W=0$ and $\cR_5|_W=x_2^5 A$ to get $U=0$ and $V_0=A$, giving the second scaling. All the prescriptions through degree five use \eqref{eq:realize}, since nonlinear curvature terms from a metric perturbation of order four start in degree six.
 
-\subsection{Two equal exits when all cubics vanish}
+\subsection{Equal exits under simultaneous vanishing of the cubics}
 
 Retain $\ell,A$ but now set $\cR_3=0$. In the original orthonormal coordinates $(y_1,y_2,t)$ with $\ell=\dx t$, take
 \[
@@ -4674,7 +4674,7 @@ In the principal bracket the rapid part $\zeta E$ commutes exactly with the slow
 \]
 Those of the slow piece are bounded by $(\eta^2/h)p_1^3\,m/r$. Both are $O(r^2m)$, and higher terms gain further powers. The imaginary and order minus one parts are smaller than the allowed error since $\beta+h=O(r^4)$. The rapid cutoff gives only the elliptic errors already discussed. The calculation is valid with a fixed Taylor precision by the uniform small power of $h$ in $p_1$.
 
-\subsection{Where the sign and energy cutoffs may vary}
+\subsection{Admissible variation of the sign and energy cutoffs}
 On the outer region $\eta\asymp r^3$ the normalization bounds the weight $r^{2n+4}$ in the terminology of Section~\ref{sec:testneg}. At the equator $Z/\rho=0$ we claim the stronger vanishing bound with weight $r^7$. Here are the details of the improvement. Use \eqref{eq:slowcommneg} with $m=r^j$ for $j=2n+4,2n+3,\dots,7$, and the nested tests \eqref{eq:out} of degree $j-1$. At the first step the errors vanish due to their extra factor $r$. At each later step they vanish by the degree $j+1$ bound on the larger support. For a nonnegative error comparison of weight $r^j$, sharp Gårding uses $p_1\lesssim r$ and the degree $j+1$ bound. As in the proof after \eqref{eq:fast}, this gives successively the vanishing of the norm at degree $j$ on a smaller set near the equator. The arguments apply initially with $h/r^6$ small. The point of the equator with $w=v=0$ and $h/r^6=1$ is strictly forbidden by \eqref{eq:osclowerneg} and the argument in the next paragraph. The rest of the compact equatorial set is covered by repeating the tests with a fixed small multiple of $h$ in their radii, which is allowed since $Xh=0$.
 
 More generally, on compact subsets of
@@ -4753,7 +4753,7 @@ In the second line use $\eta\lesssim r^3$ and $h^{-\delta_1}\le r^{-1}$. Thus $L
 All three terms of \eqref{eq:globalweight} now have vanishing norm, contradicting the normalization. The local estimate follows with $\alpha=1-1/(4n)$, on a patch independent of the Sobolev orders. For the mixed estimate use $\max(11/12,1-1/(4n))$ as in Section~\ref{sec:rec}. The fixed jet and the nonlinear argument there prove Theorem~\ref{th:finitecontact}.
 
 
-\section{What the finite tests leave on the double line}\label{sec:codimrec}
+\section{Residual conditions on the double line}\label{sec:codimrec}
 Theorem~\ref{th:finitecontact} leaves a more geometric condition than a list of completed squares. It can be tested on one smooth curve without iterating formal translations.
 
 Take two real linear functionals $L_t,L_w$ on the six curvature components with $L_t(A)\ne0$ and $L_w(K)\ne0$. Use the fixed normal chart of Section~\ref{sec:rec}. In the affine coordinates $(s,w,t)$ solve
@@ -4848,7 +4848,7 @@ In that case translate $w$ by $c s^{2p}$ and $t$ by $-f s^{3p}$. The only terms 
 Both translations have integral powers when their coefficients are nonzero.
 \end{theorem}
 
-\subsection{Why the repeated root is the same for every measurement}
+\subsection{Invariance of the repeated root under measurement}
 We first prove the algebraic assertion. Regard $A,B,\ldots$ as polynomials over $\R$ in two independent triples $n,n'$. Each nonzero such form is square-free because its degree in each of the triples is one. In the fraction field the repeated root of $\Pi$ is unique and rational. For a double root use the linear greatest common divisor with the derivative, and for a triple root use the quadratic coefficient divided by $-3$ times the leading coefficient. Write the root as $U/V$ in relatively prime polynomials. By homogeneity take $U,V$ bihomogeneous of the same bidegree. This follows also by cancelling the common factors in either formula for the root. Interchanging $n,n'$ preserves the root, so $V$ goes to a constant multiple of itself. Gauss's lemma gives
 \[
                        (Vy-U)^2\mid\Pi(y),
@@ -5176,7 +5176,7 @@ Write this factor with first coefficient one. It is unique since two distinct co
 
 In the common-kernel case the vector is unique since one transverse block is invertible. The same sign symmetry forces each inadmissible coefficient to be zero. Translate $t,w$ by $a s^{n/2},b s^{(n-\nu)/2}$. This deletes all three terms with $D_1,N_1,P$ in \eqref{eq:penc}. Thus the induction continues. The remaining alternative requires separate treatment. Translating the centre of a different scalar measurement at each step could introduce errors from the other five components at a lower weight.
 
-\subsection{A branch of zeros cannot persist through a cusp}
+\subsection{Nonpersistence of a branch of zeros at a cusp}
 Assume \eqref{eq:factor}, write $r>3p$ for the current half order, and put $m=r-p>2p$. The coordinates in \eqref{eq:factor} are used for the next calculations. On setting $w=s^m y$ search for a common surface of zeros of the form
 \begin{equation}\label{eq:branch}
                  t=T(s,y)=\sum_{j\ge1}s^{r+j}Q_j(y),
@@ -5286,7 +5286,7 @@ Complete the measured square in $\tau$ as before. The coefficient of $s^{2p}W^2$
 \end{equation}
 where $t$ now denotes the translated coordinate and the inner order is still in the half weights $1,m+\theta,r+\theta$. Apply the construction of the conormal along $t=0$ in Section~\ref{sec:cusprec}. In those final coordinates $W$ is a nonzero multiple of the new $w$ plus a multiple of $t$, and $s$ has leading term $z/\lambda_i$. Expansion of the first two terms of \eqref{eq:offmeas} in these substitutions gives the same two orders of linear terms with $z$ in place of $s$. Indeed $s(z,w,t)-s(z,0,0)=O(|w|+|t|)$, and $r+p-1\ge2p$, $r-1\ge p$. The leading potential \eqref{eq:affinepotential} gives precisely the principal part of \eqref{eq:power}. In the Schur quotient the other $c_a$ multiply at least three angular factors, so their lower orders in \eqref{eq:offmeas} cause no additional principal term.
 
-\subsection{The two unwanted linear terms in the imaginary coefficient}
+\subsection{Elimination of two linear terms in the imaginary coefficient}
 After the spatial amplitude of \eqref{eq:recb}, the residual, before insertion of $D q_z$, has the required outer order $6\nu$ and, in the half inner weights just used, has the form
 \[
         B=b_t(z)t+b_w(z)w+O_{\rm in}(n),\qquad
@@ -5521,7 +5521,7 @@ Finally apply \eqref{eq:osclowerneg} with $L=h^{1-1/n}$. Its errors are $o(W_h)$
 \]
 by Young's inequality. These comparisons in quadratic forms use the same outer weight $r^{14}$ and hence the same negligible Fefferman--Phong error. Absorb the arbitrarily small first term. The final norm in \eqref{eq:openweight} vanishes as well, contradicting normalization. This proves Proposition~\ref{prop:quarticnew}.
 
-\subsection{Which measured quartics suffice}
+\subsection{Sufficient conditions on the measured quartics}
 Assume $C=0$ and use $S,H,P_{nm}$ of Section~\ref{sec:planeframe}. Consider a real line $x_*$ on which every $P_{nm}$ has a repeated zero. Take $m$ on $W$ with kernel this line and $m(w_0)=1$. Write $s,w$ in the basis $x_*,w_0$. Then
 \begin{equation}\label{eq:newplanecond}
     S(x_*)=aA,\qquad H(x_*)=a^2A/4,\qquad
@@ -5847,7 +5847,7 @@ Perturb the projected pair within the first condition so that both $L_b$ are non
 
 In the opening example take standard coordinates $(Y_1,Y_2,t)$ and prescribe $J_\ell=Y_1|Y|^4$. Then $L_b=-b(Y)$ for tangential covectors by divergence of the prescribed $t S(Y)$. Take any two independent nonorthogonal projections. The derivative of $J_\ell$ in the first coordinate is $|Y|^4+4Y_1^2|Y|^2$. These data occur for actual metrics. First prescribe the quadratic and cubic terms by the divergence construction of \eqref{eq:realize} with the upper block of the cubic equal to $tS$. Next use that formula in degrees four and five to prescribe the indicated plane restrictions at fixed earlier data. The signs are strict for fixed lifts, so the result holds on a relatively open part of \eqref{eq:tangentinput}.
 
-\subsection{How far the momenta must be straightened}
+\subsection{Required order of straightening of the momenta}
 Use $n_3=\ell$ and the dual basis $e_1,e_2,e_3$. Thus $e_1,e_2$ are tangent to $W$. We may use $e_3$ in place of $t_0$ in the formulas. Indeed changing $t_0$ translates $Y$ by a multiple of $t$, which has higher weight. Use the immersion reference of Section~\ref{sec:flat} with a fixed sufficiently high jet, say through order twelve. In linear normal coordinates $x_1,x_2,x_3$ in this basis we have $Y=x_1e_1+x_2e_2,\ t=x_3$ and $E_i=\partial_i+O(|x|^2)$. The frame in \eqref{eq:frame} is transported by the coordinate change from the flat reference. The curvature terms through the required order agree with the target ones by Gauss. We write $O_{[k]}$ for smooth terms of weight at least $k$, with differentiated Taylor bounds.
 
 On the third cone the two transverse angular momenta will have weight two. An error merely quadratic in $Y$ would already change the leading symbol. We use the following consequence of Codazzi at each cone $i$:
@@ -5965,7 +5965,7 @@ The set $\mathcal I_N$ is semialgebraic of codimension exactly $13(N-2)$. Its in
 Every jet in $\mathcal I_N$ has a real analytic representative metric and a regular real analytic arc on which $R$ and $\nabla R$ vanish identically. Conversely any such metric and arc give a jet in $\mathcal I_N$.
 \end{theorem}
 
-\subsection{The incidence calculation with the tangent free}
+\subsection{Incidence dimension with a variable tangent}
 The tangent belongs to $W$. Use one of two projective charts with fixed transverse vectors $w_0\in W$, $t_0$ with $\ell(t_0)=1$, and write $x_*$ for the tangent normalized by a fixed linear coordinate. We may use the truncated curve of Corollary~\ref{cor:allcount}. There are $2N-4$ free parameters including the tangent. Covariant derivatives can be replaced by component derivatives in \eqref{eq:finitecurve} since the error is a smooth multiple of $R$.
 
 At each $d=3,\ldots,N$ impose the same fifteen conditions as before, namely the six values in degree $d$, the six transverse $w$ derivatives in degree $d-1$ and the three quotient $t$ derivatives in degree $d-1$. At fixed curve their joint codimension is $15(N-2)$ by triangular surjectivity. These conditions imply \emph{all} of \eqref{eq:finitecurve}. To see this inductively suppose that all first derivatives are $O(s^{d-1})$ on the curve, true at the start since the first curvature term is $A t^2$. The imposed conditions give $R(c)=O(s^{d+1})$ and $\partial_wR(c)=O(s^d)$. In the derivative along $c$ the two transverse coefficients are $O(s)$, so the derivative in the fixed tangent direction $x_*$ is $O(s^d)$ too. Differential Bianchi now gives $\partial_t R(c)(\ell,\cdot)=O(s^d)$ in the symmetric matrix notation. Its connection terms are multiples of $R$, and the covector dual to $t_0$ in the frame $x_*,w_0,t_0$ is $\ell$. This supplies the three remaining entries. Thus precisely the stated incidence set is obtained. Its projection has codimension at least
@@ -6263,9 +6263,8 @@ The cubic restriction has just the entry $w^3$ in $R_{wtwt}$. A candidate arc is
 The other third derivatives are $O(s^{3k/2-1})$ by direct differentiation. Thus $\mathcal P=O(s^{3k/2})$. In every example $r\asymp s$ on the indicated positive path, so no smaller exponent works. This completes the proof of Theorem~\ref{th:lowercurve}.
 
 \section*{Acknowledgment}
-Zirun Nie proposed the three-dimensional local isometric embedding problem as a long-term research goal. Astra, an OpenAI Codex assistant, developed the frame selection, the codimension argument, the estimates at the cubic wells and their repeated roots, the saddle multiplier, the quartic well estimate, the perturbed energy and cusp estimates, the acceleration construction, the signed profile estimate, the argument on flat intervals, the radial transport and the transverse estimates, the remaining estimates at the double characteristics and the two iterations, searched the literature, wrote the manuscript and designed the finite checks. Astra also developed the finite-contact arguments, the critical-arc estimates and their sharp examples. A separate Codex session reviewed selected arguments through Section 46 and contributed to the matrix test and the fiber counts. An additional Codex review identified the outer weight mismatch in Section~\ref{sec:ovalend}. Astra corrected the initial degree and formalized the outer weight orders, the failure of the old test, the corrected path limit and the descent from one-step bounds in Lean. The analytic estimates supplying those bounds are proved in the text.
+I proposed the three-dimensional local isometric embedding problem as a long-term research goal. Astra, an AI assistant from OpenAI, developed the frame selection, the codimension argument, the estimates at the cubic wells and their repeated roots, the saddle multiplier, the quartic well estimate, the perturbed energy and cusp estimates, the acceleration construction, the signed profile estimate, the argument on flat intervals, the radial transport and the transverse estimates, the remaining estimates at the double characteristics and the two iterations, searched the literature, wrote the manuscript and designed the finite checks. Astra also developed the finite-contact arguments, the critical-arc estimates and their sharp examples. A separate Codex session reviewed selected arguments through Section 46 and contributed to the matrix test and the fiber counts. An additional Codex review identified the outer weight mismatch in Section~\ref{sec:ovalend}. Astra corrected the initial degree and formalized the outer weight orders, the failure of the old test, the corrected path limit and the descent from one-step bounds in Lean. The analytic estimates supplying those bounds are proved in the text. \needspace{10\baselineskip}
 
-\needspace{10\baselineskip}
 \begin{thebibliography}{10}
 \setlength{\itemsep}{1bp}\setlength{\parsep}{0pt}\raggedright
 \bibitem{bekkakoike} K. Bekka and S. Koike, \href{https://arxiv.org/abs/2003.02127}{Equivalence of Kuo and Thom quantities for analytic functions}, arXiv:2003.02127, Definition 1.1.
