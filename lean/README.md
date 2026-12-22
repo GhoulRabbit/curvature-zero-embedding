@@ -6,7 +6,7 @@ parameter. The corrected test has a finite limit. The files below give a
 filter formulation and a calculation along the path in the [correction](../correction.pdf).
 The [main text](../paper.pdf) supplies the analytic estimates.
 
-## What the proofs cover
+## Scope of the Lean proofs
 
 - [OuterWeights](OuterWeights.lean) defines comparability to a power of
   a positive radius tending to zero. The normalized weight vanishes at
@@ -55,5 +55,5 @@ Alternatively put the matching lean executable on PATH and the compiled
 mathlib and package directories on LEAN_PATH. Every run compiles the
 three files in a new temporary directory, treats warnings as errors and
 checks the axioms of all 31 named theorems. The [record](checked.txt)
-lists module digests and the axioms reported by Lean. Astra wrote these
+lists module digests and the axioms reported by Lean. Astra, an AI assistant from OpenAI, wrote these
 files and ran the checks for version 3.1.
