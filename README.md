@@ -22,7 +22,9 @@ Write R<sub>j</sub> for the degree-j part of curvature in normal coordinates at 
 
 The earlier tests for signed profiles, curves of infinite-order curvature zeros and intersecting sheets of flat points remain in [§§28–32](paper.pdf#page=119).
 
-## How many metric coefficients remain undecided?
+## Undetermined metric coefficients
+
+How many metric coefficients remain undecided?
 
 Fix the lower metric coefficients, with R₂ ≠ 0. The last two columns bound the dimension of a closed semialgebraic set containing the jets left open by the respective tests. Outside the indicated set every smooth completion admits a local embedding. The [summary table](paper.pdf#page=4) gives the hypotheses for higher orders.
 
@@ -41,7 +43,9 @@ Fix the metric through order four with R₂ = Aℓ² ≠ 0. For N ≥ 3 consider
 
 Outside that set, [Theorem 47.1](paper.pdf#page=223) gives sharp lower bounds |R| + r|∇R| ≥ c r<sup>M</sup> for distance r to o. For C ≠ 0 the exponent is N if there is no common triple root, and max{N, 3k/2} at a common triple root, with k the largest odd integer below N. For C = 0 the theorem allows a scalar measurement with nonzero quadratic coefficient and nonzero quartic having real projective roots of multiplicity at most two. Then M = N except at N = 4, where M = 9/2. This last measurement condition applies to the lower bound alone. The embedding tests keep their separate hypotheses.
 
-## 曲率和一阶导数同时为零时，三维光滑黎曼度量能否局部等距嵌入六维欧氏空间？
+## 曲率及其一阶导数消失处的三维局部等距嵌入
+
+曲率和一阶导数同时为零时，三维光滑黎曼度量能否局部等距嵌入六维欧氏空间？
 
 第三版给出新的充分条件。若曲率二次项为非零的 Aℓ²，三次项在平面 ker ℓ 上的限制至少有一个分量非零，只要不存在一条经过基点的光滑正则弧，使曲率及其协变导数沿弧在基点同时消失到无穷阶，就能局部光滑等距嵌入。三次限制全为零时，第 44、45 节另有条件。一般情形仍然开放。
 
@@ -61,7 +65,7 @@ Run `python -I verify.py` with Python 3.10 or newer. The [stand-alone program](v
 
 For the correction, the program evaluates the counterexample family at 80 rational inputs, checks 110 moment orders and makes 264 Taylor remainder comparisons. Separate Codex reviews checked the change of initial weight, the nested cutoffs, the two added degrees and selected later estimates. These are finite tests and local proof reviews. The analytic estimates and nonlinear iteration have no complete independent verification or Lean formalization.
 
-Zirun Nie proposed the problem as a research goal. Astra, an OpenAI Codex assistant, developed the arguments, searched the literature, drafted the manuscript and ran the finite tests. Other Codex sessions contributed to the matrix criterion, the fiber counts and the correction. The Acknowledgment records the scope of these contributions.
+I proposed the problem as a research goal. Astra, an AI assistant from OpenAI, developed the arguments, searched the literature, drafted the manuscript and ran the finite tests. Other Codex sessions contributed to the matrix criterion, the fiber counts and the correction. The Acknowledgment records the scope of these contributions.
 
 ## Earlier versions
 
@@ -77,6 +81,6 @@ Zirun Nie. Smooth isometric embedding in six dimensions at curvature zeros of th
 
 [Citation file](CITATION.cff) · [GitHub repository](https://github.com/GhoulRabbit/curvature-zero-embedding)
 
-Paper SHA-256 `ded39c6fdf180c154a9e46f061b935513a9864c67639a277e050881e3b3afa0a`
+Paper SHA-256 `54b4ab7ae1a6b89501e0547e86cfb6d1235a12eade1c2bc88d9fd54a716ec792`
 
 Correction SHA-256 `4997eab7d1d729646860367b1e2b089943492ee6a49b05a2ecee7367000d606f`

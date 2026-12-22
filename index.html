@@ -53,7 +53,7 @@ aside h2 {margin:.5em 0;font-size:1.17em}
 <p><strong>When C ≠ 0</strong>, <a href="paper.pdf#page=192">Theorem 41.1</a> gives a smooth local embedding if there is no smooth regular arc through o along which both R and ∇R vanish to infinite order at o. A square can persist through many successive curvature terms. Following its center and solving a transport equation on a returning separatrix lets the argument continue to arbitrary finite order.</p>
 <p><strong>When C = 0</strong>, <a href="paper.pdf#page=208">Theorem 44.1</a> requires the same absence of a flat critical arc, a nonvanishing condition on H(ℓ, ·) for H = R₄ restricted to W, and a covector pair whose nonzero binary quartic has only simple complex projective roots apart from at most one ordinary double root. <a href="paper.pdf#page=211">Theorem 45.1</a> treats certain cases with two tangent axes under separate sign conditions.</p>
 <p>The earlier tests for signed profiles, curves of infinite-order curvature zeros and intersecting sheets of flat points remain in <a href="paper.pdf#page=119">§§28–32</a>.</p>
-<h2 id="dimensions">How many metric coefficients remain undecided?</h2>
+<h2 id="dimensions">Undetermined metric coefficients</h2><p>How many metric coefficients remain undecided?</p>
 <p>Fix the lower metric coefficients, with R₂ ≠ 0. The last two columns bound the dimension of a closed semialgebraic set containing the jets left open by the respective tests. Outside the indicated set every smooth completion admits a local embedding. The <a href="paper.pdf#page=4">summary table</a> gives the hypotheses for higher orders.</p>
 <table aria-label="Upper bounds on the dimension left open"><thead><tr><th scope="col">Varying orders</th><th scope="col">Dimension</th><th scope="col">v2 bound</th><th scope="col">v3 bound</th></tr></thead><tbody>
 <tr><td>5</td><td>126</td><td>115</td><td>113</td></tr>
@@ -66,7 +66,7 @@ aside h2 {margin:.5em 0;font-size:1.17em}
 <p>Fix the metric through order four with R₂ = Aℓ² ≠ 0. For N ≥ 3 consider the jets through order N + 2 admitting a regular arc c through o with R(c(s)) = O(s<sup>N+1</sup>) and ∇R(c(s)) = O(s<sup>N</sup>). <a href="paper.pdf#page=217">Theorem 46.1</a> gives this set exact codimension 13(N − 2). Every such jet has an analytic representative with an analytic arc along which both tensors vanish identically. For N ≥ 4 each nonempty fiber over the previous order has codimension 13 or 14, and both occur.</p>
 <p>Outside that set, <a href="paper.pdf#page=223">Theorem 47.1</a> gives sharp lower bounds |R| + r|∇R| ≥ c r<sup>M</sup> for distance r to o. For C ≠ 0 the exponent is N if there is no common triple root, and max{N, 3k/2} at a common triple root, with k the largest odd integer below N. For C = 0 the theorem allows a scalar measurement with nonzero quadratic coefficient and nonzero quartic having real projective roots of multiplicity at most two. Then M = N except at N = 4, where M = 9/2. This last measurement condition applies to the lower bound alone. The embedding tests keep their separate hypotheses.</p>
 <section lang="zh-CN">
-<h2 id="chinese">曲率和一阶导数同时为零时，三维光滑黎曼度量能否局部等距嵌入六维欧氏空间？</h2>
+<h2 id="chinese">曲率及其一阶导数消失处的三维局部等距嵌入</h2><p>曲率和一阶导数同时为零时，三维光滑黎曼度量能否局部等距嵌入六维欧氏空间？</p>
 <p>第三版给出新的充分条件。若曲率二次项为非零的 Aℓ²，三次项在平面 ker ℓ 上的限制至少有一个分量非零，只要不存在一条经过基点的光滑正则弧，使曲率及其协变导数沿弧在基点同时消失到无穷阶，就能局部光滑等距嵌入。三次限制全为零时，第 44、45 节另有条件。一般情形仍然开放。</p>
 <p>固定至四阶且曲率二次项非零，五至七阶度量系数共 510 维，判据留下的范围至多 471 维。临界弧条件的精确余维与最优幂次见第 46、47 节。落在判据所留范围内的度量仍有可嵌入的例子。</p>
 <p><strong>第 18 节勘误</strong>　前两版在二重根的负四次项分支用了十阶起始测试。该处权重为十二阶，第三版已改从十二阶逐级降到七阶，补齐了命题 16.1 中 −11/12 估计的证明。各定理原陈述保留。</p>
@@ -77,7 +77,7 @@ aside h2 {margin:.5em 0;font-size:1.17em}
 <p>Version 3.1 adds <a href="https://github.com/GhoulRabbit/curvature-zero-embedding/tree/v3.1/lean">31 Lean theorems</a> on the orders of the outer weights, the old and corrected tests along the explicit path and descent from the one-step inequalities. The paper proves the analytic inputs. <a href="lean/checked.txt">Verification record</a>.</p>
 <p>Run <code>python -I verify.py</code> with Python 3.10 or newer. The <a href="verify.py">stand-alone program</a> uses the standard library with assertions enabled. Its <a href="verification.txt">recorded output</a> includes the earlier polynomial, frame, moment and iteration checks, 11,304 and 1,176 endpoint comparisons for the two later scalings, 159,598 comparisons for the power bounds, 78 explicit metrics and 112 fiber examples.</p>
 <p>For the correction, the program evaluates the counterexample family at 80 rational inputs, checks 110 moment orders and makes 264 Taylor remainder comparisons. Separate Codex reviews checked the change of initial weight, the nested cutoffs, the two added degrees and selected later estimates. These are finite tests and local proof reviews. The analytic estimates and nonlinear iteration have no complete independent verification or Lean formalization.</p>
-<p>Zirun Nie proposed the problem as a research goal. Astra, an OpenAI Codex assistant, developed the arguments, searched the literature, drafted the manuscript and ran the finite tests. Other Codex sessions contributed to the matrix criterion, the fiber counts and the correction. The Acknowledgment records the scope of these contributions.</p>
+<p>I proposed the problem as a research goal. Astra, an AI assistant from OpenAI, developed the arguments, searched the literature, drafted the manuscript and ran the finite tests. Other Codex sessions contributed to the matrix criterion, the fiber counts and the correction. The Acknowledgment records the scope of these contributions.</p>
 <h2 id="versions">Earlier versions</h2>
 <p><a href="https://github.com/GhoulRabbit/curvature-zero-embedding/tree/2e87f36cc0c6c65708532bafc521db25bece168e">Version 3.0</a> gives the corrected argument and the finite checks.</p>
 <p><a href="https://github.com/GhoulRabbit/curvature-zero-embedding/tree/db8e70601926418b9f39364d3a2201b3e802ca41">First version (1.0)</a> · <a href="https://github.com/GhoulRabbit/curvature-zero-embedding/blob/db8e70601926418b9f39364d3a2201b3e802ca41/paper.pdf">PDF 1.0</a> · <a href="https://github.com/GhoulRabbit/curvature-zero-embedding/blob/db8e70601926418b9f39364d3a2201b3e802ca41/paper.tex#L2188">§18, line 2188</a> · <code>db8e70601926418b9f39364d3a2201b3e802ca41</code></p>
@@ -85,7 +85,7 @@ aside h2 {margin:.5em 0;font-size:1.17em}
 <h2 id="citation">Citation</h2>
 <p>Zirun Nie. Smooth isometric embedding in six dimensions at curvature zeros of three-manifolds. Preprint, version 3.1, 16 December 2026. <a href="https://ghoulrabbit.github.io/curvature-zero-embedding/">https://ghoulrabbit.github.io/curvature-zero-embedding/</a></p>
 <p><a href="CITATION.cff">Citation file</a> · <a href="https://github.com/GhoulRabbit/curvature-zero-embedding">GitHub repository</a></p>
-<p>Paper SHA-256 <code>ded39c6fdf180c154a9e46f061b935513a9864c67639a277e050881e3b3afa0a</code></p>
+<p>Paper SHA-256 <code>54b4ab7ae1a6b89501e0547e86cfb6d1235a12eade1c2bc88d9fd54a716ec792</code></p>
 <p>Correction SHA-256 <code>4997eab7d1d729646860367b1e2b089943492ee6a49b05a2ecee7367000d606f</code></p>
 </main>
 </body>
