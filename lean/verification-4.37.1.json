@@ -1,0 +1,217 @@
+{
+  "auditImports": [
+    "ConcretePath.lean",
+    "Descent.lean"
+  ],
+  "axiomChanges": {},
+  "axioms": {
+    "OuterWeights.OrderAt.above": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.OrderAt.below": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.OrderAt.mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.OrderAt.not_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.OrderAt.power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.OrderAt.unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.Path.admissible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.Path.cutoff_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.Path.exact10": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.Path.exact12": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.Path.new_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.Path.old_diverges": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.Path.old_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.Path.radius_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.Path.u_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.Path.u_tendsto": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.Step.pass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.corrected_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.descent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.failure_at_ten": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.missing_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.negative_quartic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.negative_quintic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.negative_weight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.old_test_fails": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.outer_descent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.positive_double": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.ray_radius": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.test_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.test_diverges": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OuterWeights.witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "compilerOptions": [
+    "-j",
+    "1"
+  ],
+  "formalizationTag": "lean-v4.37.1",
+  "format": 1,
+  "lean": "6be762c4573d467cf3159beda61a8e74cc269a36",
+  "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+  "method": "Direct compilation and named axiom queries. The original version-specific wrapper was not run.",
+  "modules": [
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "OuterWeights.lean",
+      "sha256": "2f0691c0344aaa7f306fc10c02248ed3383c03e9749f3b218890bd22bc8b12f5",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "OuterWeights.lean"
+      ],
+      "path": "ConcretePath.lean",
+      "sha256": "c3986e063a09eed6b50be26646033d14dc03ad3cb407bac7de5ac832f4ea10cf",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "OuterWeights.lean"
+      ],
+      "path": "Descent.lean",
+      "sha256": "01d2cb80a6c99932a53f7f0b3d5147922b48ab402d3ec2f9886a8cfda82e76a0",
+      "warnings": 0
+    }
+  ],
+  "packages": {
+    "Cli": "34f029c3662d55f9d83b8231c636030769aaa555",
+    "LeanSearchClient": "bb1df0f7eae8bd95584b37b5f6bd33c6440d2e3c",
+    "Qq": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",
+    "aesop": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+    "batteries": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+    "importGraph": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
+    "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+    "plausible": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9",
+    "proofwidgets": "b73b2425e20b658d63cd5ae2ed30be6348834470"
+  },
+  "paperVersion": "3.1",
+  "previousCommit": "4327db9ddc41cdd5b4f2ec42e14c25de732d1647",
+  "priorAxiomCount": 31,
+  "scope": "Compilation of the listed Lean sources. See README.md for the scope of the proofs.",
+  "sourceFiles": 3,
+  "warningCount": 0
+}

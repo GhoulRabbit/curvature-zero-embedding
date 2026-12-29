@@ -51,7 +51,7 @@ theorem missing_step [l.NeBot] (m : ℕ) (hl : a ≤ m) (hh : m < b) :
   · intro j x
     dsimp [U]
     split <;> norm_num
-  · simpa only [U, if_neg (not_le.mpr hh)] using
+  · simpa only [U, ite_eq_right (not_le.mpr hh)] using
       (tendsto_const_nhds : Tendsto (fun _ : ι => (0:ℝ)) l (𝓝 0))
   · intro j _ _ hne
     refine ⟨1,fun _ => 0,zero_le_one,tendsto_const_nhds,Eventually.of_forall ?_⟩
@@ -63,7 +63,7 @@ theorem missing_step [l.NeBot] (m : ℕ) (hl : a ≤ m) (hh : m < b) :
       simp [U,hj,hs]
   · intro h
     have h1 : Tendsto (U a) l (𝓝 1) := by
-      simpa only [U, if_pos hl] using
+      simpa only [U, ite_eq_left hl] using
         (tendsto_const_nhds : Tendsto (fun _ : ι => (1:ℝ)) l (𝓝 1))
     exact one_ne_zero (tendsto_nhds_unique h1 h)
 

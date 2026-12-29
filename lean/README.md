@@ -41,19 +41,23 @@ sequence. It makes no assertion about the existence of a differential
 operator realizing that sequence. The embedding theorem and the
 classification of metric jets lie outside this formalization.
 
-## Reproduce
+## Lean 4.37.1
 
-Use Lean 4.19.0 and a built mathlib v4.19.0 with its dependencies. From a
-mathlib project directory run the following command with Python 3.10 or
-newer, using the full path to this directory.
+3 source files compiled with 0 warnings. The [record](verification-4.37.1.json) gives the source hashes, build order, warning counts and dependency revisions. The [toolchain](lean-toolchain) and [Lake configuration](lakefile.toml) fix Lean and [mathlib](https://github.com/leanprover-community/mathlib4/tree/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf).
 
-```text
-lake env python -I -S /path/to/lean/verify.py
+All 31 axiom sets agree with the Lean 4.19.0 record.
+
+The direct build used the default warning policy. The logs were checked separately for warnings. The earlier scripts and verification records refer to Lean 4.19.0. The current run used direct compilation and separate axiom checks.
+
+From this directory, with Elan, Git and Python 3.11 or later installed, run
+
+```sh
+lake update
+lake exe cache get
+python verify-4.37.1.py
 ```
 
-Alternatively put the matching lean executable on PATH and the compiled
-mathlib and package directories on LEAN_PATH. Every run compiles the
-three files in a new temporary directory, treats warnings as errors and
-checks the axioms of all 31 named theorems. The [record](checked.txt)
-lists module digests and the axioms reported by Lean. Astra, an AI assistant from OpenAI, wrote these
+The [rebuild script](verify-4.37.1.py) checks the pinned revisions and source hashes, compiles the files in a fresh directory and compares the axiom reports by name. Use `python verify-4.37.1.py --inputs-only` for a source and configuration check without compilation. For the original commands and evidence, check out the [Lean 4.19.0 snapshot](https://github.com/GhoulRabbit/curvature-zero-embedding/tree/4327db9ddc41cdd5b4f2ec42e14c25de732d1647).
+
+Astra, an AI assistant from OpenAI, wrote these
 files and ran the checks for version 3.1.

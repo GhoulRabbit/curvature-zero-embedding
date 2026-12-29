@@ -6,6 +6,8 @@ Zirun Nie · Qiuzhen College, Tsinghua University · 16 December 2026 · Version
 
 Can a smooth three-dimensional metric be locally isometrically embedded in Euclidean six-space at a point where curvature and its first covariant derivative both vanish? This preprint gives sufficient conditions for the smooth Schläfli problem in dimension three. The general case remains open.
 
+**Lean 4.37.1.** [`lean-v4.37.1`](https://github.com/GhoulRabbit/curvature-zero-embedding/tree/lean-v4.37.1) fixes the proof files and toolchain for this check. See [build instructions](lean/README.md) and the [Lean 4.19.0 snapshot](https://github.com/GhoulRabbit/curvature-zero-embedding/tree/4327db9ddc41cdd5b4f2ec42e14c25de732d1647). The manuscript remains at version 3.1. Its statements and the scope of the formalization are unchanged.
+
 ## Correction to §18 of versions 1.0 and 2.0
 
 At a double root with negative quartic coefficient (g < 0), the outer weight W<sub>b</sub> = r⁶η² has order twelve. The quotient W<sub>b</sub>/r¹⁰ tends to zero, so the earlier argument after (121) used an inadmissible initial test. The corrected proof starts with A₁₂ and descends through degrees 11, 10, 9, 8 and 7. Simple roots and the positive quartic case still start at degree ten.
@@ -59,7 +61,7 @@ The reduced characteristic geometry goes back to [Bryant, Griffiths and Yang](ht
 
 ## Verification and scope
 
-Version 3.1 adds [31 Lean theorems](lean/README.md) on the outer weight orders, the divergent old test, its finite replacement along the correction path and the descent to order seven. The localized inequalities used in the descent are analytic inputs. [Verification record](lean/checked.txt).
+Version 3.1 adds [31 Lean theorems](lean/README.md) on the outer weight orders, the divergent old test, its finite replacement along the correction path and the descent to order seven. The localized inequalities used in the descent are analytic inputs. [Verification record](lean/verification-4.37.1.json).
 
 Run `python -I verify.py` with Python 3.10 or newer. The [stand-alone program](verify.py) uses the standard library with assertions enabled. Its [recorded output](verification.txt) includes the earlier polynomial, frame, moment and iteration checks, 11,304 and 1,176 endpoint comparisons for the two later scalings, 159,598 comparisons for the power bounds, 78 explicit metrics and 112 fiber examples.
 

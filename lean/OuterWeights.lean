@@ -137,7 +137,7 @@ theorem test_bounded {A : ι → ℝ} {C : ℝ}
   rw [abs_div, abs_mul, abs_of_pos hx, abs_of_pos hp, div_le_iff₀ hp]
   calc
     _ ≤ r x * (C * r x ^ k) := mul_le_mul_of_nonneg_left hax hx.le
-    _ = C / a * (a * r x ^ (k+1)) := by rw [pow_succ]; field_simp; ring
+    _ = C / a * (a * r x ^ (k+1)) := by rw [pow_succ]; field_simp
     _ ≤ _ := mul_le_mul_of_nonneg_left hxw.1 (by positivity)
 
 /-- Any amplitude with a nonvanishing lower-order part blows up in

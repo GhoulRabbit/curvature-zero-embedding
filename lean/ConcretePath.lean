@@ -45,7 +45,7 @@ theorem u_tendsto (hr : Radius l x) : Tendsto (fun i => u (x i)) l (𝓝 1) := b
 theorem cutoff_limit (hr : Radius l x) :
     Tendsto (fun i => cutoffSix (x i)) l (𝓝 0) := by
   have h : Tendsto (fun i => x i ^ 2 / (1 + x i ^ 2)) l (𝓝 0) := by
-    simpa using (hr.zero.pow 2).div ((hr.zero.pow 2).const_add (1:ℝ)) (by norm_num)
+    simpa using! (hr.zero.pow 2).div ((hr.zero.pow 2).const_add (1:ℝ)) (by norm_num)
   refine h.congr' ?_
   filter_upwards [hr.pos] with i hi
   dsimp [cutoffSix]
@@ -72,25 +72,23 @@ theorem exact10 {t : ℝ} (ht : 0 < t) (B : ℝ) :
   have hu : 0 < u t := zero_lt_one.trans_le (u_bounds t).1
   unfold test term weight radius
   field_simp
-  ring
 
 theorem exact12 {t : ℝ} (ht : 0 < t) (B : ℝ) :
     test 4 B t = -(B^4) * u t ^ 3 / (1+t) := by
   have hu : 0 < u t := zero_lt_one.trans_le (u_bounds t).1
   unfold test term weight radius
   field_simp
-  ring
 
 theorem old_limit (hr : Radius l x) (B : ℝ) :
     Tendsto (fun i => x i ^ 2 * test 3 B (x i)) l (𝓝 (-(B^3))) := by
   have h : Tendsto (fun i => -(B^3) * u (x i) / (1+x i)) l (𝓝 (-(B^3))) := by
-    simpa using ((u_tendsto hr).const_mul (-(B^3))).div (hr.zero.const_add 1) (by norm_num)
+    simpa using! ((u_tendsto hr).const_mul (-(B^3))).div (hr.zero.const_add 1) (by norm_num)
   exact h.congr' (hr.pos.mono fun _ ht => (exact10 ht B).symm)
 
 theorem new_limit (hr : Radius l x) (B : ℝ) :
     Tendsto (fun i => test 4 B (x i)) l (𝓝 (-(B^4))) := by
   have h : Tendsto (fun i => -(B^4) * u (x i)^3 / (1+x i)) l (𝓝 (-(B^4))) := by
-    simpa using (((u_tendsto hr).pow 3).const_mul (-(B^4))).div
+    simpa using! (((u_tendsto hr).pow 3).const_mul (-(B^4))).div
       (hr.zero.const_add 1) (by norm_num)
   exact h.congr' (hr.pos.mono fun _ ht => (exact12 ht B).symm)
 
